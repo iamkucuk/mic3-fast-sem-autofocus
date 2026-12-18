@@ -1,0 +1,60 @@
+{
+ "blind14_in_training": false,
+ "cnn": {
+  "n_test_vols": 14,
+  "n_train_vols": 26,
+  "reused_from_work_dir": true
+ },
+ "ideac": {
+  "n_test_vols": 14,
+  "n_train_vols": 26,
+  "reused_from_work_dir": true,
+  "steps": 5000
+ },
+ "protocol": "strict_train26_only_zero_blind14",
+ "test_volumes": [
+  "vol_18",
+  "vol_19",
+  "vol_20",
+  "vol_21",
+  "vol_22",
+  "vol_23",
+  "vol_24",
+  "vol_25",
+  "vol_26",
+  "vol_27",
+  "vol_28",
+  "vol_29",
+  "vol_30",
+  "vol_31"
+ ],
+ "total_sec": 283.8,
+ "train_volumes": [
+  "vol_01",
+  "vol_02",
+  "vol_03",
+  "vol_04",
+  "vol_05",
+  "vol_06",
+  "vol_07",
+  "vol_08",
+  "vol_09",
+  "vol_10",
+  "vol_11",
+  "vol_12",
+  "vol_13",
+  "vol_14",
+  "vol_15",
+  "vol_16",
+  "vol_17",
+  "vol_32",
+  "vol_33",
+  "vol_34",
+  "vol_35",
+  "vol_36",
+  "vol_37",
+  "vol_38",
+  "vol_39",
+  "vol_40"
+ ]
+}

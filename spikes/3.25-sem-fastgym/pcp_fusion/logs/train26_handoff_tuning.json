@@ -1,0 +1,1409 @@
+{
+  "split": "train26_only",
+  "volumes": [
+    "vol_01",
+    "vol_02",
+    "vol_03",
+    "vol_04",
+    "vol_05",
+    "vol_06",
+    "vol_07",
+    "vol_08",
+    "vol_09",
+    "vol_10",
+    "vol_11",
+    "vol_12",
+    "vol_13",
+    "vol_14",
+    "vol_15",
+    "vol_16",
+    "vol_17",
+    "vol_32",
+    "vol_33",
+    "vol_34",
+    "vol_35",
+    "vol_36",
+    "vol_37",
+    "vol_38",
+    "vol_39",
+    "vol_40"
+  ],
+  "blind14_touched": false,
+  "selection_criterion": "max mean_3cap_exact among use_polish=True with max_oob_rate <= 0.025",
+  "selected": {
+    "name": "full_then_polish_r1_me6",
+    "mode": "full_then_polish",
+    "max_pcp_steps": 0,
+    "min_polish_rem": 1,
+    "phys_max_excursion": 6,
+    "use_polish": true
+  },
+  "candidates": [
+    {
+      "config": {
+        "name": "pcp_c3_standalone",
+        "mode": "none",
+        "max_pcp_steps": 0,
+        "min_polish_rem": 0,
+        "phys_max_excursion": 6,
+        "use_polish": false
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14621,
+          "wrong_stop": 220,
+          "truncated": 0,
+          "left_area": 299,
+          "within1": 14624,
+          "sum_steps": 293483,
+          "sum_pcp_steps": 293483,
+          "exact": 0.9657,
+          "oob_rate": 0.0197,
+          "within1_rate": 0.9659,
+          "mean_steps": 19.38,
+          "mean_pcp_steps": 19.38
+        },
+        "25": {
+          "n": 15140,
+          "success": 14533,
+          "wrong_stop": 352,
+          "truncated": 0,
+          "left_area": 255,
+          "within1": 14539,
+          "sum_steps": 271003,
+          "sum_pcp_steps": 271003,
+          "exact": 0.9599,
+          "oob_rate": 0.0168,
+          "within1_rate": 0.9603,
+          "mean_steps": 17.9,
+          "mean_pcp_steps": 17.9
+        },
+        "15": {
+          "n": 15140,
+          "success": 13333,
+          "wrong_stop": 1627,
+          "truncated": 0,
+          "left_area": 180,
+          "within1": 13502,
+          "sum_steps": 200258,
+          "sum_pcp_steps": 200258,
+          "exact": 0.8806,
+          "oob_rate": 0.0119,
+          "within1_rate": 0.8918,
+          "mean_steps": 13.23,
+          "mean_pcp_steps": 13.23
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9767,
+        "vol_14": 0.7498,
+        "vol_16": 0.8546,
+        "vol_39": 0.9369
+      },
+      "mean_3cap_exact": 0.9354,
+      "max_oob_rate": 0.0197
+    },
+    {
+      "config": {
+        "name": "fixed_k4_me6",
+        "mode": "fixed_k",
+        "max_pcp_steps": 4,
+        "min_polish_rem": 0,
+        "phys_max_excursion": 6,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14099,
+          "wrong_stop": 985,
+          "truncated": 0,
+          "left_area": 56,
+          "within1": 14099,
+          "sum_steps": 289441,
+          "sum_pcp_steps": 60560,
+          "exact": 0.9312,
+          "oob_rate": 0.0037,
+          "within1_rate": 0.9312,
+          "mean_steps": 19.12,
+          "mean_pcp_steps": 4.0
+        },
+        "25": {
+          "n": 15140,
+          "success": 13640,
+          "wrong_stop": 1444,
+          "truncated": 0,
+          "left_area": 56,
+          "within1": 13702,
+          "sum_steps": 279026,
+          "sum_pcp_steps": 60560,
+          "exact": 0.9009,
+          "oob_rate": 0.0037,
+          "within1_rate": 0.905,
+          "mean_steps": 18.43,
+          "mean_pcp_steps": 4.0
+        },
+        "15": {
+          "n": 15140,
+          "success": 10762,
+          "wrong_stop": 4322,
+          "truncated": 0,
+          "left_area": 56,
+          "within1": 11774,
+          "sum_steps": 216162,
+          "sum_pcp_steps": 60560,
+          "exact": 0.7108,
+          "oob_rate": 0.0037,
+          "within1_rate": 0.7777,
+          "mean_steps": 14.28,
+          "mean_pcp_steps": 4.0
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9913,
+        "vol_14": 0.5582,
+        "vol_16": 0.797,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.8477,
+      "max_oob_rate": 0.0037
+    },
+    {
+      "config": {
+        "name": "fixed_k5_me6",
+        "mode": "fixed_k",
+        "max_pcp_steps": 5,
+        "min_polish_rem": 0,
+        "phys_max_excursion": 6,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14439,
+          "wrong_stop": 647,
+          "truncated": 0,
+          "left_area": 54,
+          "within1": 14439,
+          "sum_steps": 271017,
+          "sum_pcp_steps": 75673,
+          "exact": 0.9537,
+          "oob_rate": 0.0036,
+          "within1_rate": 0.9537,
+          "mean_steps": 17.9,
+          "mean_pcp_steps": 5.0
+        },
+        "25": {
+          "n": 15140,
+          "success": 14044,
+          "wrong_stop": 1042,
+          "truncated": 0,
+          "left_area": 54,
+          "within1": 14071,
+          "sum_steps": 262275,
+          "sum_pcp_steps": 75673,
+          "exact": 0.9276,
+          "oob_rate": 0.0036,
+          "within1_rate": 0.9294,
+          "mean_steps": 17.32,
+          "mean_pcp_steps": 5.0
+        },
+        "15": {
+          "n": 15140,
+          "success": 11513,
+          "wrong_stop": 3573,
+          "truncated": 0,
+          "left_area": 54,
+          "within1": 12214,
+          "sum_steps": 208931,
+          "sum_pcp_steps": 75673,
+          "exact": 0.7604,
+          "oob_rate": 0.0036,
+          "within1_rate": 0.8067,
+          "mean_steps": 13.8,
+          "mean_pcp_steps": 5.0
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9913,
+        "vol_14": 0.6792,
+        "vol_16": 0.8189,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.8806,
+      "max_oob_rate": 0.0036
+    },
+    {
+      "config": {
+        "name": "fixed_k6_me6",
+        "mode": "fixed_k",
+        "max_pcp_steps": 6,
+        "min_polish_rem": 0,
+        "phys_max_excursion": 6,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14474,
+          "wrong_stop": 563,
+          "truncated": 0,
+          "left_area": 103,
+          "within1": 14474,
+          "sum_steps": 256081,
+          "sum_pcp_steps": 90770,
+          "exact": 0.956,
+          "oob_rate": 0.0068,
+          "within1_rate": 0.956,
+          "mean_steps": 16.91,
+          "mean_pcp_steps": 6.0
+        },
+        "25": {
+          "n": 15140,
+          "success": 14039,
+          "wrong_stop": 998,
+          "truncated": 0,
+          "left_area": 103,
+          "within1": 14056,
+          "sum_steps": 248100,
+          "sum_pcp_steps": 90770,
+          "exact": 0.9273,
+          "oob_rate": 0.0068,
+          "within1_rate": 0.9284,
+          "mean_steps": 16.39,
+          "mean_pcp_steps": 6.0
+        },
+        "15": {
+          "n": 15140,
+          "success": 12085,
+          "wrong_stop": 2952,
+          "truncated": 0,
+          "left_area": 103,
+          "within1": 12562,
+          "sum_steps": 203035,
+          "sum_pcp_steps": 90770,
+          "exact": 0.7982,
+          "oob_rate": 0.0068,
+          "within1_rate": 0.8297,
+          "mean_steps": 13.41,
+          "mean_pcp_steps": 6.0
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9883,
+        "vol_14": 0.701,
+        "vol_16": 0.8258,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.8938,
+      "max_oob_rate": 0.0068
+    },
+    {
+      "config": {
+        "name": "fixed_k7_me6",
+        "mode": "fixed_k",
+        "max_pcp_steps": 7,
+        "min_polish_rem": 0,
+        "phys_max_excursion": 6,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14520,
+          "wrong_stop": 508,
+          "truncated": 0,
+          "left_area": 112,
+          "within1": 14521,
+          "sum_steps": 245284,
+          "sum_pcp_steps": 105837,
+          "exact": 0.959,
+          "oob_rate": 0.0074,
+          "within1_rate": 0.9591,
+          "mean_steps": 16.2,
+          "mean_pcp_steps": 6.99
+        },
+        "25": {
+          "n": 15140,
+          "success": 14014,
+          "wrong_stop": 1014,
+          "truncated": 0,
+          "left_area": 112,
+          "within1": 14036,
+          "sum_steps": 238067,
+          "sum_pcp_steps": 105837,
+          "exact": 0.9256,
+          "oob_rate": 0.0074,
+          "within1_rate": 0.9271,
+          "mean_steps": 15.72,
+          "mean_pcp_steps": 6.99
+        },
+        "15": {
+          "n": 15140,
+          "success": 12505,
+          "wrong_stop": 2524,
+          "truncated": 0,
+          "left_area": 111,
+          "within1": 12939,
+          "sum_steps": 200404,
+          "sum_pcp_steps": 105837,
+          "exact": 0.826,
+          "oob_rate": 0.0073,
+          "within1_rate": 0.8546,
+          "mean_steps": 13.24,
+          "mean_pcp_steps": 6.99
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9825,
+        "vol_14": 0.713,
+        "vol_16": 0.8217,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.9035,
+      "max_oob_rate": 0.0074
+    },
+    {
+      "config": {
+        "name": "fixed_k8_me6",
+        "mode": "fixed_k",
+        "max_pcp_steps": 8,
+        "min_polish_rem": 0,
+        "phys_max_excursion": 6,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14590,
+          "wrong_stop": 441,
+          "truncated": 0,
+          "left_area": 109,
+          "within1": 14590,
+          "sum_steps": 239544,
+          "sum_pcp_steps": 120890,
+          "exact": 0.9637,
+          "oob_rate": 0.0072,
+          "within1_rate": 0.9637,
+          "mean_steps": 15.82,
+          "mean_pcp_steps": 7.98
+        },
+        "25": {
+          "n": 15140,
+          "success": 14083,
+          "wrong_stop": 948,
+          "truncated": 0,
+          "left_area": 109,
+          "within1": 14100,
+          "sum_steps": 232753,
+          "sum_pcp_steps": 120890,
+          "exact": 0.9302,
+          "oob_rate": 0.0072,
+          "within1_rate": 0.9313,
+          "mean_steps": 15.37,
+          "mean_pcp_steps": 7.98
+        },
+        "15": {
+          "n": 15140,
+          "success": 12671,
+          "wrong_stop": 2361,
+          "truncated": 0,
+          "left_area": 108,
+          "within1": 13110,
+          "sum_steps": 199842,
+          "sum_pcp_steps": 120890,
+          "exact": 0.8369,
+          "oob_rate": 0.0071,
+          "within1_rate": 0.8659,
+          "mean_steps": 13.2,
+          "mean_pcp_steps": 7.98
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9854,
+        "vol_14": 0.7295,
+        "vol_16": 0.8354,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.9103,
+      "max_oob_rate": 0.0072
+    },
+    {
+      "config": {
+        "name": "fixed_k10_me6",
+        "mode": "fixed_k",
+        "max_pcp_steps": 10,
+        "min_polish_rem": 0,
+        "phys_max_excursion": 6,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14649,
+          "wrong_stop": 360,
+          "truncated": 0,
+          "left_area": 131,
+          "within1": 14650,
+          "sum_steps": 233947,
+          "sum_pcp_steps": 150975,
+          "exact": 0.9676,
+          "oob_rate": 0.0087,
+          "within1_rate": 0.9676,
+          "mean_steps": 15.45,
+          "mean_pcp_steps": 9.97
+        },
+        "25": {
+          "n": 15140,
+          "success": 14119,
+          "wrong_stop": 890,
+          "truncated": 0,
+          "left_area": 131,
+          "within1": 14127,
+          "sum_steps": 228037,
+          "sum_pcp_steps": 150975,
+          "exact": 0.9326,
+          "oob_rate": 0.0087,
+          "within1_rate": 0.9331,
+          "mean_steps": 15.06,
+          "mean_pcp_steps": 9.97
+        },
+        "15": {
+          "n": 15140,
+          "success": 12949,
+          "wrong_stop": 2062,
+          "truncated": 0,
+          "left_area": 129,
+          "within1": 13329,
+          "sum_steps": 200599,
+          "sum_pcp_steps": 150902,
+          "exact": 0.8553,
+          "oob_rate": 0.0085,
+          "within1_rate": 0.8804,
+          "mean_steps": 13.25,
+          "mean_pcp_steps": 9.97
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9883,
+        "vol_14": 0.7453,
+        "vol_16": 0.8532,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.9185,
+      "max_oob_rate": 0.0087
+    },
+    {
+      "config": {
+        "name": "fixed_k6_me3",
+        "mode": "fixed_k",
+        "max_pcp_steps": 6,
+        "min_polish_rem": 0,
+        "phys_max_excursion": 3,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14542,
+          "wrong_stop": 498,
+          "truncated": 0,
+          "left_area": 100,
+          "within1": 14543,
+          "sum_steps": 256643,
+          "sum_pcp_steps": 90770,
+          "exact": 0.9605,
+          "oob_rate": 0.0066,
+          "within1_rate": 0.9606,
+          "mean_steps": 16.95,
+          "mean_pcp_steps": 6.0
+        },
+        "25": {
+          "n": 15140,
+          "success": 14045,
+          "wrong_stop": 995,
+          "truncated": 0,
+          "left_area": 100,
+          "within1": 14077,
+          "sum_steps": 248951,
+          "sum_pcp_steps": 90770,
+          "exact": 0.9277,
+          "oob_rate": 0.0066,
+          "within1_rate": 0.9298,
+          "mean_steps": 16.44,
+          "mean_pcp_steps": 6.0
+        },
+        "15": {
+          "n": 15140,
+          "success": 12007,
+          "wrong_stop": 3033,
+          "truncated": 0,
+          "left_area": 100,
+          "within1": 12682,
+          "sum_steps": 203276,
+          "sum_pcp_steps": 90770,
+          "exact": 0.7931,
+          "oob_rate": 0.0066,
+          "within1_rate": 0.8376,
+          "mean_steps": 13.43,
+          "mean_pcp_steps": 6.0
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9883,
+        "vol_14": 0.7423,
+        "vol_16": 0.8313,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.8937,
+      "max_oob_rate": 0.0066
+    },
+    {
+      "config": {
+        "name": "fixed_k8_me3",
+        "mode": "fixed_k",
+        "max_pcp_steps": 8,
+        "min_polish_rem": 0,
+        "phys_max_excursion": 3,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14630,
+          "wrong_stop": 406,
+          "truncated": 0,
+          "left_area": 104,
+          "within1": 14632,
+          "sum_steps": 239635,
+          "sum_pcp_steps": 120890,
+          "exact": 0.9663,
+          "oob_rate": 0.0069,
+          "within1_rate": 0.9664,
+          "mean_steps": 15.83,
+          "mean_pcp_steps": 7.98
+        },
+        "25": {
+          "n": 15140,
+          "success": 14159,
+          "wrong_stop": 877,
+          "truncated": 0,
+          "left_area": 104,
+          "within1": 14186,
+          "sum_steps": 232977,
+          "sum_pcp_steps": 120890,
+          "exact": 0.9352,
+          "oob_rate": 0.0069,
+          "within1_rate": 0.937,
+          "mean_steps": 15.39,
+          "mean_pcp_steps": 7.98
+        },
+        "15": {
+          "n": 15140,
+          "success": 12686,
+          "wrong_stop": 2351,
+          "truncated": 0,
+          "left_area": 103,
+          "within1": 13181,
+          "sum_steps": 199837,
+          "sum_pcp_steps": 120890,
+          "exact": 0.8379,
+          "oob_rate": 0.0068,
+          "within1_rate": 0.8706,
+          "mean_steps": 13.2,
+          "mean_pcp_steps": 7.98
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9854,
+        "vol_14": 0.7543,
+        "vol_16": 0.8395,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.9131,
+      "max_oob_rate": 0.0069
+    },
+    {
+      "config": {
+        "name": "after_jumps_k6_r6_me6",
+        "mode": "after_jumps",
+        "max_pcp_steps": 6,
+        "min_polish_rem": 6,
+        "phys_max_excursion": 6,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14433,
+          "wrong_stop": 619,
+          "truncated": 0,
+          "left_area": 88,
+          "within1": 14433,
+          "sum_steps": 264227,
+          "sum_pcp_steps": 77141,
+          "exact": 0.9533,
+          "oob_rate": 0.0058,
+          "within1_rate": 0.9533,
+          "mean_steps": 17.45,
+          "mean_pcp_steps": 5.1
+        },
+        "25": {
+          "n": 15140,
+          "success": 13955,
+          "wrong_stop": 1097,
+          "truncated": 0,
+          "left_area": 88,
+          "within1": 13975,
+          "sum_steps": 255813,
+          "sum_pcp_steps": 77141,
+          "exact": 0.9217,
+          "oob_rate": 0.0058,
+          "within1_rate": 0.9231,
+          "mean_steps": 16.9,
+          "mean_pcp_steps": 5.1
+        },
+        "15": {
+          "n": 15140,
+          "success": 11738,
+          "wrong_stop": 3314,
+          "truncated": 0,
+          "left_area": 88,
+          "within1": 12283,
+          "sum_steps": 206797,
+          "sum_pcp_steps": 77141,
+          "exact": 0.7753,
+          "oob_rate": 0.0058,
+          "within1_rate": 0.8113,
+          "mean_steps": 13.66,
+          "mean_pcp_steps": 5.1
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9883,
+        "vol_14": 0.7025,
+        "vol_16": 0.775,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.8834,
+      "max_oob_rate": 0.0058
+    },
+    {
+      "config": {
+        "name": "after_jumps_k8_r6_me6",
+        "mode": "after_jumps",
+        "max_pcp_steps": 8,
+        "min_polish_rem": 6,
+        "phys_max_excursion": 6,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14521,
+          "wrong_stop": 543,
+          "truncated": 0,
+          "left_area": 76,
+          "within1": 14521,
+          "sum_steps": 255791,
+          "sum_pcp_steps": 83636,
+          "exact": 0.9591,
+          "oob_rate": 0.005,
+          "within1_rate": 0.9591,
+          "mean_steps": 16.9,
+          "mean_pcp_steps": 5.52
+        },
+        "25": {
+          "n": 15140,
+          "success": 14025,
+          "wrong_stop": 1039,
+          "truncated": 0,
+          "left_area": 76,
+          "within1": 14044,
+          "sum_steps": 248376,
+          "sum_pcp_steps": 83636,
+          "exact": 0.9264,
+          "oob_rate": 0.005,
+          "within1_rate": 0.9276,
+          "mean_steps": 16.41,
+          "mean_pcp_steps": 5.52
+        },
+        "15": {
+          "n": 15140,
+          "success": 12041,
+          "wrong_stop": 3024,
+          "truncated": 0,
+          "left_area": 75,
+          "within1": 12574,
+          "sum_steps": 205541,
+          "sum_pcp_steps": 83636,
+          "exact": 0.7953,
+          "oob_rate": 0.005,
+          "within1_rate": 0.8305,
+          "mean_steps": 13.58,
+          "mean_pcp_steps": 5.52
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9854,
+        "vol_14": 0.7205,
+        "vol_16": 0.7805,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.8936,
+      "max_oob_rate": 0.005
+    },
+    {
+      "config": {
+        "name": "after_jumps_k8_r0_me6",
+        "mode": "after_jumps",
+        "max_pcp_steps": 8,
+        "min_polish_rem": 0,
+        "phys_max_excursion": 6,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14521,
+          "wrong_stop": 543,
+          "truncated": 0,
+          "left_area": 76,
+          "within1": 14521,
+          "sum_steps": 255791,
+          "sum_pcp_steps": 83636,
+          "exact": 0.9591,
+          "oob_rate": 0.005,
+          "within1_rate": 0.9591,
+          "mean_steps": 16.9,
+          "mean_pcp_steps": 5.52
+        },
+        "25": {
+          "n": 15140,
+          "success": 14025,
+          "wrong_stop": 1039,
+          "truncated": 0,
+          "left_area": 76,
+          "within1": 14044,
+          "sum_steps": 248376,
+          "sum_pcp_steps": 83636,
+          "exact": 0.9264,
+          "oob_rate": 0.005,
+          "within1_rate": 0.9276,
+          "mean_steps": 16.41,
+          "mean_pcp_steps": 5.52
+        },
+        "15": {
+          "n": 15140,
+          "success": 12041,
+          "wrong_stop": 3024,
+          "truncated": 0,
+          "left_area": 75,
+          "within1": 12574,
+          "sum_steps": 205541,
+          "sum_pcp_steps": 83636,
+          "exact": 0.7953,
+          "oob_rate": 0.005,
+          "within1_rate": 0.8305,
+          "mean_steps": 13.58,
+          "mean_pcp_steps": 5.52
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9854,
+        "vol_14": 0.7205,
+        "vol_16": 0.7805,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.8936,
+      "max_oob_rate": 0.005
+    },
+    {
+      "config": {
+        "name": "after_jumps_k10_r4_me6",
+        "mode": "after_jumps",
+        "max_pcp_steps": 10,
+        "min_polish_rem": 4,
+        "phys_max_excursion": 6,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14548,
+          "wrong_stop": 517,
+          "truncated": 0,
+          "left_area": 75,
+          "within1": 14548,
+          "sum_steps": 253855,
+          "sum_pcp_steps": 85146,
+          "exact": 0.9609,
+          "oob_rate": 0.005,
+          "within1_rate": 0.9609,
+          "mean_steps": 16.77,
+          "mean_pcp_steps": 5.62
+        },
+        "25": {
+          "n": 15140,
+          "success": 14042,
+          "wrong_stop": 1023,
+          "truncated": 0,
+          "left_area": 75,
+          "within1": 14060,
+          "sum_steps": 246792,
+          "sum_pcp_steps": 85146,
+          "exact": 0.9275,
+          "oob_rate": 0.005,
+          "within1_rate": 0.9287,
+          "mean_steps": 16.3,
+          "mean_pcp_steps": 5.62
+        },
+        "15": {
+          "n": 15140,
+          "success": 12135,
+          "wrong_stop": 2932,
+          "truncated": 0,
+          "left_area": 73,
+          "within1": 12637,
+          "sum_steps": 205689,
+          "sum_pcp_steps": 85146,
+          "exact": 0.8015,
+          "oob_rate": 0.0048,
+          "within1_rate": 0.8347,
+          "mean_steps": 13.59,
+          "mean_pcp_steps": 5.62
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9883,
+        "vol_14": 0.731,
+        "vol_16": 0.7805,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.8966,
+      "max_oob_rate": 0.005
+    },
+    {
+      "config": {
+        "name": "after_jumps_k8_r6_me3",
+        "mode": "after_jumps",
+        "max_pcp_steps": 8,
+        "min_polish_rem": 6,
+        "phys_max_excursion": 3,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14587,
+          "wrong_stop": 482,
+          "truncated": 0,
+          "left_area": 71,
+          "within1": 14589,
+          "sum_steps": 255595,
+          "sum_pcp_steps": 83636,
+          "exact": 0.9635,
+          "oob_rate": 0.0047,
+          "within1_rate": 0.9636,
+          "mean_steps": 16.88,
+          "mean_pcp_steps": 5.52
+        },
+        "25": {
+          "n": 15140,
+          "success": 14116,
+          "wrong_stop": 953,
+          "truncated": 0,
+          "left_area": 71,
+          "within1": 14139,
+          "sum_steps": 248866,
+          "sum_pcp_steps": 83636,
+          "exact": 0.9324,
+          "oob_rate": 0.0047,
+          "within1_rate": 0.9339,
+          "mean_steps": 16.44,
+          "mean_pcp_steps": 5.52
+        },
+        "15": {
+          "n": 15140,
+          "success": 12014,
+          "wrong_stop": 3056,
+          "truncated": 0,
+          "left_area": 70,
+          "within1": 12741,
+          "sum_steps": 205600,
+          "sum_pcp_steps": 83636,
+          "exact": 0.7935,
+          "oob_rate": 0.0046,
+          "within1_rate": 0.8415,
+          "mean_steps": 13.58,
+          "mean_pcp_steps": 5.52
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9854,
+        "vol_14": 0.7521,
+        "vol_16": 0.8052,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.8965,
+      "max_oob_rate": 0.0047
+    },
+    {
+      "config": {
+        "name": "after_jumps_k8_r0_me3",
+        "mode": "after_jumps",
+        "max_pcp_steps": 8,
+        "min_polish_rem": 0,
+        "phys_max_excursion": 3,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14587,
+          "wrong_stop": 482,
+          "truncated": 0,
+          "left_area": 71,
+          "within1": 14589,
+          "sum_steps": 255595,
+          "sum_pcp_steps": 83636,
+          "exact": 0.9635,
+          "oob_rate": 0.0047,
+          "within1_rate": 0.9636,
+          "mean_steps": 16.88,
+          "mean_pcp_steps": 5.52
+        },
+        "25": {
+          "n": 15140,
+          "success": 14116,
+          "wrong_stop": 953,
+          "truncated": 0,
+          "left_area": 71,
+          "within1": 14139,
+          "sum_steps": 248866,
+          "sum_pcp_steps": 83636,
+          "exact": 0.9324,
+          "oob_rate": 0.0047,
+          "within1_rate": 0.9339,
+          "mean_steps": 16.44,
+          "mean_pcp_steps": 5.52
+        },
+        "15": {
+          "n": 15140,
+          "success": 12014,
+          "wrong_stop": 3056,
+          "truncated": 0,
+          "left_area": 70,
+          "within1": 12741,
+          "sum_steps": 205600,
+          "sum_pcp_steps": 83636,
+          "exact": 0.7935,
+          "oob_rate": 0.0046,
+          "within1_rate": 0.8415,
+          "mean_steps": 13.58,
+          "mean_pcp_steps": 5.52
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9854,
+        "vol_14": 0.7521,
+        "vol_16": 0.8052,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.8965,
+      "max_oob_rate": 0.0047
+    },
+    {
+      "config": {
+        "name": "full_then_polish_r1_me6",
+        "mode": "full_then_polish",
+        "max_pcp_steps": 0,
+        "min_polish_rem": 1,
+        "phys_max_excursion": 6,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14718,
+          "wrong_stop": 123,
+          "truncated": 0,
+          "left_area": 299,
+          "within1": 14718,
+          "sum_steps": 308462,
+          "sum_pcp_steps": 293471,
+          "exact": 0.9721,
+          "oob_rate": 0.0197,
+          "within1_rate": 0.9721,
+          "mean_steps": 20.37,
+          "mean_pcp_steps": 19.38
+        },
+        "25": {
+          "n": 15140,
+          "success": 14593,
+          "wrong_stop": 292,
+          "truncated": 0,
+          "left_area": 255,
+          "within1": 14598,
+          "sum_steps": 285159,
+          "sum_pcp_steps": 270713,
+          "exact": 0.9639,
+          "oob_rate": 0.0168,
+          "within1_rate": 0.9642,
+          "mean_steps": 18.83,
+          "mean_pcp_steps": 17.88
+        },
+        "15": {
+          "n": 15140,
+          "success": 13334,
+          "wrong_stop": 1626,
+          "truncated": 0,
+          "left_area": 180,
+          "within1": 13519,
+          "sum_steps": 205552,
+          "sum_pcp_steps": 195813,
+          "exact": 0.8807,
+          "oob_rate": 0.0119,
+          "within1_rate": 0.8929,
+          "mean_steps": 13.58,
+          "mean_pcp_steps": 12.93
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9913,
+        "vol_14": 0.7566,
+        "vol_16": 0.8916,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.9389,
+      "max_oob_rate": 0.0197
+    },
+    {
+      "config": {
+        "name": "full_then_polish_r4_me6",
+        "mode": "full_then_polish",
+        "max_pcp_steps": 0,
+        "min_polish_rem": 4,
+        "phys_max_excursion": 6,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14716,
+          "wrong_stop": 126,
+          "truncated": 0,
+          "left_area": 298,
+          "within1": 14716,
+          "sum_steps": 308459,
+          "sum_pcp_steps": 293409,
+          "exact": 0.972,
+          "oob_rate": 0.0197,
+          "within1_rate": 0.972,
+          "mean_steps": 20.37,
+          "mean_pcp_steps": 19.38
+        },
+        "25": {
+          "n": 15140,
+          "success": 14564,
+          "wrong_stop": 333,
+          "truncated": 0,
+          "left_area": 243,
+          "within1": 14573,
+          "sum_steps": 284413,
+          "sum_pcp_steps": 267752,
+          "exact": 0.962,
+          "oob_rate": 0.0161,
+          "within1_rate": 0.9625,
+          "mean_steps": 18.79,
+          "mean_pcp_steps": 17.69
+        },
+        "15": {
+          "n": 15140,
+          "success": 13057,
+          "wrong_stop": 1937,
+          "truncated": 0,
+          "left_area": 146,
+          "within1": 13356,
+          "sum_steps": 201892,
+          "sum_pcp_steps": 165498,
+          "exact": 0.8624,
+          "oob_rate": 0.0096,
+          "within1_rate": 0.8822,
+          "mean_steps": 13.34,
+          "mean_pcp_steps": 10.93
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9913,
+        "vol_14": 0.7551,
+        "vol_16": 0.8916,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.9321,
+      "max_oob_rate": 0.0197
+    },
+    {
+      "config": {
+        "name": "full_then_polish_r6_me6",
+        "mode": "full_then_polish",
+        "max_pcp_steps": 0,
+        "min_polish_rem": 6,
+        "phys_max_excursion": 6,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14716,
+          "wrong_stop": 127,
+          "truncated": 0,
+          "left_area": 297,
+          "within1": 14716,
+          "sum_steps": 308451,
+          "sum_pcp_steps": 293354,
+          "exact": 0.972,
+          "oob_rate": 0.0196,
+          "within1_rate": 0.972,
+          "mean_steps": 20.37,
+          "mean_pcp_steps": 19.38
+        },
+        "25": {
+          "n": 15140,
+          "success": 14529,
+          "wrong_stop": 379,
+          "truncated": 0,
+          "left_area": 232,
+          "within1": 14536,
+          "sum_steps": 282191,
+          "sum_pcp_steps": 262765,
+          "exact": 0.9596,
+          "oob_rate": 0.0153,
+          "within1_rate": 0.9601,
+          "mean_steps": 18.64,
+          "mean_pcp_steps": 17.36
+        },
+        "15": {
+          "n": 15140,
+          "success": 12869,
+          "wrong_stop": 2150,
+          "truncated": 0,
+          "left_area": 121,
+          "within1": 13221,
+          "sum_steps": 200059,
+          "sum_pcp_steps": 135932,
+          "exact": 0.85,
+          "oob_rate": 0.008,
+          "within1_rate": 0.8732,
+          "mean_steps": 13.21,
+          "mean_pcp_steps": 8.98
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9913,
+        "vol_14": 0.7551,
+        "vol_16": 0.8916,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.9272,
+      "max_oob_rate": 0.0196
+    },
+    {
+      "config": {
+        "name": "full_then_polish_r8_me6",
+        "mode": "full_then_polish",
+        "max_pcp_steps": 0,
+        "min_polish_rem": 8,
+        "phys_max_excursion": 6,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14717,
+          "wrong_stop": 126,
+          "truncated": 0,
+          "left_area": 297,
+          "within1": 14717,
+          "sum_steps": 308448,
+          "sum_pcp_steps": 293290,
+          "exact": 0.9721,
+          "oob_rate": 0.0196,
+          "within1_rate": 0.9721,
+          "mean_steps": 20.37,
+          "mean_pcp_steps": 19.37
+        },
+        "25": {
+          "n": 15140,
+          "success": 14487,
+          "wrong_stop": 440,
+          "truncated": 0,
+          "left_area": 213,
+          "within1": 14514,
+          "sum_steps": 278205,
+          "sum_pcp_steps": 253621,
+          "exact": 0.9569,
+          "oob_rate": 0.0141,
+          "within1_rate": 0.9587,
+          "mean_steps": 18.38,
+          "mean_pcp_steps": 16.75
+        },
+        "15": {
+          "n": 15140,
+          "success": 12505,
+          "wrong_stop": 2524,
+          "truncated": 0,
+          "left_area": 111,
+          "within1": 12939,
+          "sum_steps": 200404,
+          "sum_pcp_steps": 105837,
+          "exact": 0.826,
+          "oob_rate": 0.0073,
+          "within1_rate": 0.8546,
+          "mean_steps": 13.24,
+          "mean_pcp_steps": 6.99
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9913,
+        "vol_14": 0.7558,
+        "vol_16": 0.8916,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.9183,
+      "max_oob_rate": 0.0196
+    },
+    {
+      "config": {
+        "name": "full_then_polish_r4_me3",
+        "mode": "full_then_polish",
+        "max_pcp_steps": 0,
+        "min_polish_rem": 4,
+        "phys_max_excursion": 3,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14715,
+          "wrong_stop": 127,
+          "truncated": 0,
+          "left_area": 298,
+          "within1": 14715,
+          "sum_steps": 308441,
+          "sum_pcp_steps": 293409,
+          "exact": 0.9719,
+          "oob_rate": 0.0197,
+          "within1_rate": 0.9719,
+          "mean_steps": 20.37,
+          "mean_pcp_steps": 19.38
+        },
+        "25": {
+          "n": 15140,
+          "success": 14562,
+          "wrong_stop": 335,
+          "truncated": 0,
+          "left_area": 243,
+          "within1": 14573,
+          "sum_steps": 284415,
+          "sum_pcp_steps": 267752,
+          "exact": 0.9618,
+          "oob_rate": 0.0161,
+          "within1_rate": 0.9625,
+          "mean_steps": 18.79,
+          "mean_pcp_steps": 17.69
+        },
+        "15": {
+          "n": 15140,
+          "success": 13057,
+          "wrong_stop": 1937,
+          "truncated": 0,
+          "left_area": 146,
+          "within1": 13356,
+          "sum_steps": 201892,
+          "sum_pcp_steps": 165498,
+          "exact": 0.8624,
+          "oob_rate": 0.0096,
+          "within1_rate": 0.8822,
+          "mean_steps": 13.34,
+          "mean_pcp_steps": 10.93
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9913,
+        "vol_14": 0.7543,
+        "vol_16": 0.8916,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.9321,
+      "max_oob_rate": 0.0197
+    },
+    {
+      "config": {
+        "name": "full_then_polish_r6_me3",
+        "mode": "full_then_polish",
+        "max_pcp_steps": 0,
+        "min_polish_rem": 6,
+        "phys_max_excursion": 3,
+        "use_polish": true
+      },
+      "caps": {
+        "50": {
+          "n": 15140,
+          "success": 14715,
+          "wrong_stop": 128,
+          "truncated": 0,
+          "left_area": 297,
+          "within1": 14715,
+          "sum_steps": 308434,
+          "sum_pcp_steps": 293354,
+          "exact": 0.9719,
+          "oob_rate": 0.0196,
+          "within1_rate": 0.9719,
+          "mean_steps": 20.37,
+          "mean_pcp_steps": 19.38
+        },
+        "25": {
+          "n": 15140,
+          "success": 14524,
+          "wrong_stop": 384,
+          "truncated": 0,
+          "left_area": 232,
+          "within1": 14533,
+          "sum_steps": 282189,
+          "sum_pcp_steps": 262765,
+          "exact": 0.9593,
+          "oob_rate": 0.0153,
+          "within1_rate": 0.9599,
+          "mean_steps": 18.64,
+          "mean_pcp_steps": 17.36
+        },
+        "15": {
+          "n": 15140,
+          "success": 12876,
+          "wrong_stop": 2150,
+          "truncated": 0,
+          "left_area": 114,
+          "within1": 13260,
+          "sum_steps": 200032,
+          "sum_pcp_steps": 135932,
+          "exact": 0.8505,
+          "oob_rate": 0.0075,
+          "within1_rate": 0.8758,
+          "mean_steps": 13.21,
+          "mean_pcp_steps": 8.98
+        }
+      },
+      "diag_train26_vols_c50": {
+        "vol_12": 0.9913,
+        "vol_14": 0.7543,
+        "vol_16": 0.8916,
+        "vol_39": 1.0
+      },
+      "mean_3cap_exact": 0.9272,
+      "max_oob_rate": 0.0196
+    }
+  ],
+  "wall_s": 174.38
+}

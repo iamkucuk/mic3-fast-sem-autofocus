@@ -1,0 +1,926 @@
+{
+ "phys:default@cap50": {
+  "episodes": 2560,
+  "real_exact": 0.9043,
+  "mismatches": 0,
+  "real_wall_sec": 45.2,
+  "examples": []
+ },
+ "phys:default@cap25": {
+  "episodes": 2560,
+  "real_exact": 0.8695,
+  "mismatches": 0,
+  "real_wall_sec": 37.7,
+  "examples": []
+ },
+ "phys:default@cap15": {
+  "episodes": 2560,
+  "real_exact": 0.5785,
+  "mismatches": 0,
+  "real_wall_sec": 29.3,
+  "examples": []
+ },
+ "rl_raw@cap50": {
+  "episodes": 2560,
+  "real_exact": 0.8688,
+  "mismatches": 0,
+  "real_wall_sec": 176.2,
+  "examples": []
+ },
+ "rl_raw@cap25": {
+  "episodes": 2560,
+  "real_exact": 0.7371,
+  "mismatches": 0,
+  "real_wall_sec": 115.5,
+  "examples": []
+ },
+ "rl_raw@cap15": {
+  "episodes": 2560,
+  "real_exact": 0.2137,
+  "mismatches": 0,
+  "real_wall_sec": 84.4,
+  "examples": []
+ },
+ "rl_upstream@cap50": {
+  "episodes": 2560,
+  "real_exact": 0.8777,
+  "mismatches": 0,
+  "real_wall_sec": 115.9,
+  "examples": []
+ },
+ "rl_upstream@cap25": {
+  "episodes": 2560,
+  "real_exact": 0.7668,
+  "mismatches": 0,
+  "real_wall_sec": 83.7,
+  "examples": []
+ },
+ "rl_upstream@cap15": {
+  "episodes": 2560,
+  "real_exact": 0.352,
+  "mismatches": 0,
+  "real_wall_sec": 69.5,
+  "examples": []
+ },
+ "rl_rtb@cap50": {
+  "episodes": 2560,
+  "real_exact": 0.8859,
+  "mismatches": 0,
+  "real_wall_sec": 89.6,
+  "examples": []
+ },
+ "rl_rtb@cap25": {
+  "episodes": 2560,
+  "real_exact": 0.8266,
+  "mismatches": 0,
+  "real_wall_sec": 76.3,
+  "examples": []
+ },
+ "rl_rtb@cap15": {
+  "episodes": 2560,
+  "real_exact": 0.5758,
+  "mismatches": 0,
+  "real_wall_sec": 56.5,
+  "examples": []
+ },
+ "quadls_polar@cap50": {
+  "episodes": 2560,
+  "real_exact": 0.777,
+  "mismatches": 0,
+  "real_wall_sec": 79.7,
+  "examples": []
+ },
+ "quadls_polar@cap25": {
+  "episodes": 2560,
+  "real_exact": 0.7395,
+  "mismatches": 0,
+  "real_wall_sec": 75.4,
+  "examples": []
+ },
+ "quadls_polar@cap15": {
+  "episodes": 2560,
+  "real_exact": 0.402,
+  "mismatches": 0,
+  "real_wall_sec": 61.1,
+  "examples": []
+ },
+ "pdlive:pd_phys@cap50": {
+  "episodes": 640,
+  "real_exact": 0.9375,
+  "mismatches": 0,
+  "real_wall_sec": 14.5,
+  "examples": []
+ },
+ "pdlive:pd_phys@cap15": {
+  "episodes": 640,
+  "real_exact": 0.6328,
+  "mismatches": 0,
+  "real_wall_sec": 12.3,
+  "examples": []
+ },
+ "cnnlive:pm2@cap50": {
+  "episodes": 640,
+  "real_exact": 0.95,
+  "mismatches": 1,
+  "real_wall_sec": 24.9,
+  "examples": [
+   {
+    "vid": "vol_15",
+    "start": [
+     -2,
+     -2,
+     5
+    ],
+    "real": [
+     "wrong_stop",
+     16,
+     [
+      0,
+      -1,
+      5
+     ]
+    ],
+    "fast": [
+     "success",
+     19,
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "cnnlive:pm2@cap15": {
+  "episodes": 640,
+  "real_exact": 0.7531,
+  "mismatches": 1,
+  "real_wall_sec": 21.2,
+  "examples": [
+   {
+    "vid": "vol_15",
+    "start": [
+     -2,
+     -2,
+     5
+    ],
+    "real": [
+     "wrong_stop",
+     15,
+     [
+      0,
+      -1,
+      5
+     ]
+    ],
+    "fast": [
+     "success",
+     15,
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "cnnlive:p2@cap50": {
+  "episodes": 640,
+  "real_exact": 0.9391,
+  "mismatches": 1,
+  "real_wall_sec": 22.2,
+  "examples": [
+   {
+    "vid": "vol_28",
+    "start": [
+     -4,
+     2,
+     -4
+    ],
+    "real": [
+     "success",
+     15,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "fast": [
+     "success",
+     13,
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "cnnlive:p2@cap15": {
+  "episodes": 640,
+  "real_exact": 0.7609,
+  "mismatches": 1,
+  "real_wall_sec": 20.8,
+  "examples": [
+   {
+    "vid": "vol_28",
+    "start": [
+     -4,
+     2,
+     -4
+    ],
+    "real": [
+     "success",
+     15,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "fast": [
+     "success",
+     13,
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "phys:sens_max_excursion_m50@cap50": {
+  "episodes": 2560,
+  "real_exact": 0.9223,
+  "mismatches": 0,
+  "real_wall_sec": 34.1,
+  "examples": []
+ },
+ "phys:sens_max_excursion_m50@cap25": {
+  "episodes": 2560,
+  "real_exact": 0.9008,
+  "mismatches": 0,
+  "real_wall_sec": 33.4,
+  "examples": []
+ },
+ "phys:sens_max_excursion_m50@cap15": {
+  "episodes": 2560,
+  "real_exact": 0.6387,
+  "mismatches": 0,
+  "real_wall_sec": 27.5,
+  "examples": []
+ },
+ "cnnlive:pm2:sens_max_excursion_m50@cap50": {
+  "episodes": 640,
+  "real_exact": 0.9547,
+  "mismatches": 1,
+  "real_wall_sec": 20.7,
+  "examples": [
+   {
+    "vid": "vol_15",
+    "start": [
+     -2,
+     -2,
+     5
+    ],
+    "real": [
+     "wrong_stop",
+     16,
+     [
+      0,
+      -1,
+      5
+     ]
+    ],
+    "fast": [
+     "success",
+     18,
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "cnnlive:pm2:sens_max_excursion_m50@cap25": {
+  "episodes": 640,
+  "real_exact": 0.9391,
+  "mismatches": 1,
+  "real_wall_sec": 20.9,
+  "examples": [
+   {
+    "vid": "vol_15",
+    "start": [
+     -2,
+     -2,
+     5
+    ],
+    "real": [
+     "wrong_stop",
+     16,
+     [
+      0,
+      -1,
+      5
+     ]
+    ],
+    "fast": [
+     "success",
+     18,
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "cnnlive:pm2@cap25": {
+  "episodes": 640,
+  "real_exact": 0.9344,
+  "mismatches": 1,
+  "real_wall_sec": 20.5,
+  "examples": [
+   {
+    "vid": "vol_15",
+    "start": [
+     -2,
+     -2,
+     5
+    ],
+    "real": [
+     "wrong_stop",
+     16,
+     [
+      0,
+      -1,
+      5
+     ]
+    ],
+    "fast": [
+     "success",
+     19,
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "restartlive:pm2:2@cap50": {
+  "episodes": 640,
+  "real_exact": 0.9703,
+  "mismatches": 1,
+  "real_wall_sec": 37.5,
+  "examples": [
+   {
+    "vid": "vol_15",
+    "start": [
+     -2,
+     -2,
+     5
+    ],
+    "real": [
+     "success",
+     33,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "fast": [
+     "success",
+     22,
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "restartlive:pm2:2@cap25": {
+  "episodes": 640,
+  "real_exact": 0.9359,
+  "mismatches": 1,
+  "real_wall_sec": 33.0,
+  "examples": [
+   {
+    "vid": "vol_15",
+    "start": [
+     -2,
+     -2,
+     5
+    ],
+    "real": [
+     "wrong_stop",
+     24,
+     [
+      0,
+      0,
+      2
+     ]
+    ],
+    "fast": [
+     "success",
+     22,
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "restartlive:pm2:2@cap15": {
+  "episodes": 640,
+  "real_exact": 0.7531,
+  "mismatches": 1,
+  "real_wall_sec": 23.1,
+  "examples": [
+   {
+    "vid": "vol_15",
+    "start": [
+     -2,
+     -2,
+     5
+    ],
+    "real": [
+     "wrong_stop",
+     15,
+     [
+      0,
+      -1,
+      5
+     ]
+    ],
+    "fast": [
+     "success",
+     15,
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "mapfostlive:2:3:direct:plain@cap50": {
+  "episodes": 640,
+  "real_exact": 0.0672,
+  "mismatches": 0,
+  "real_wall_sec": 31.4,
+  "examples": []
+ },
+ "mapfostlive:2:3:direct:plain@cap15": {
+  "episodes": 640,
+  "real_exact": 0.0672,
+  "mismatches": 0,
+  "real_wall_sec": 20.6,
+  "examples": []
+ },
+ "mapfostlive:1:5:visit:rtb@cap50": {
+  "episodes": 640,
+  "real_exact": 0.1953,
+  "mismatches": 0,
+  "real_wall_sec": 26.5,
+  "examples": []
+ },
+ "mapfostlive:1:5:visit:rtb@cap15": {
+  "episodes": 640,
+  "real_exact": 0.1641,
+  "mismatches": 0,
+  "real_wall_sec": 37.1,
+  "examples": []
+ },
+ "cnniterlive:pm2:all:rtb@cap50": {
+  "episodes": 640,
+  "real_exact": 0.2812,
+  "mismatches": 2,
+  "real_wall_sec": 383.2,
+  "examples": [
+   {
+    "vid": "vol_14",
+    "start": [
+     5,
+     2,
+     -1
+    ],
+    "real": [
+     "wrong_stop",
+     19,
+     [
+      1,
+      0,
+      0
+     ]
+    ],
+    "fast": [
+     "wrong_stop",
+     21,
+     [
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "vid": "vol_39",
+    "start": [
+     -4,
+     -1,
+     -2
+    ],
+    "real": [
+     "wrong_stop",
+     50,
+     [
+      0,
+      -1,
+      -1
+     ]
+    ],
+    "fast": [
+     "wrong_stop",
+     50,
+     [
+      0,
+      -1,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "cnniterlive:pm2:all:rtb@cap15": {
+  "episodes": 640,
+  "real_exact": 0.2281,
+  "mismatches": 1,
+  "real_wall_sec": 71.4,
+  "examples": [
+   {
+    "vid": "vol_14",
+    "start": [
+     5,
+     2,
+     -1
+    ],
+    "real": [
+     "wrong_stop",
+     14,
+     [
+      2,
+      1,
+      -1
+     ]
+    ],
+    "fast": [
+     "wrong_stop",
+     13,
+     [
+      2,
+      0,
+      -1
+     ]
+    ]
+   }
+  ]
+ },
+ "cnniterlive:p2:3:plain@cap50": {
+  "episodes": 640,
+  "real_exact": 0.0344,
+  "mismatches": 3,
+  "real_wall_sec": 61.6,
+  "examples": [
+   {
+    "vid": "vol_09",
+    "start": [
+     -1,
+     -3,
+     1
+    ],
+    "real": [
+     "wrong_stop",
+     7,
+     [
+      0,
+      -2,
+      -3
+     ]
+    ],
+    "fast": [
+     "wrong_stop",
+     7,
+     [
+      0,
+      -3,
+      -3
+     ]
+    ]
+   },
+   {
+    "vid": "vol_13",
+    "start": [
+     2,
+     1,
+     -2
+    ],
+    "real": [
+     "left_area",
+     5,
+     [
+      6,
+      3,
+      -3
+     ]
+    ],
+    "fast": [
+     "left_area",
+     6,
+     [
+      7,
+      3,
+      -3
+     ]
+    ]
+   },
+   {
+    "vid": "vol_28",
+    "start": [
+     -4,
+     2,
+     -4
+    ],
+    "real": [
+     "wrong_stop",
+     6,
+     [
+      -1,
+      0,
+      -1
+     ]
+    ],
+    "fast": [
+     "wrong_stop",
+     7,
+     [
+      0,
+      1,
+      -2
+     ]
+    ]
+   }
+  ]
+ },
+ "cnniterlive:p2:3:plain@cap15": {
+  "episodes": 640,
+  "real_exact": 0.0344,
+  "mismatches": 3,
+  "real_wall_sec": 68.0,
+  "examples": [
+   {
+    "vid": "vol_09",
+    "start": [
+     -1,
+     -3,
+     1
+    ],
+    "real": [
+     "wrong_stop",
+     7,
+     [
+      0,
+      -2,
+      -3
+     ]
+    ],
+    "fast": [
+     "wrong_stop",
+     7,
+     [
+      0,
+      -3,
+      -3
+     ]
+    ]
+   },
+   {
+    "vid": "vol_13",
+    "start": [
+     2,
+     1,
+     -2
+    ],
+    "real": [
+     "left_area",
+     5,
+     [
+      6,
+      3,
+      -3
+     ]
+    ],
+    "fast": [
+     "left_area",
+     6,
+     [
+      7,
+      3,
+      -3
+     ]
+    ]
+   },
+   {
+    "vid": "vol_28",
+    "start": [
+     -4,
+     2,
+     -4
+    ],
+    "real": [
+     "wrong_stop",
+     6,
+     [
+      -1,
+      0,
+      -1
+     ]
+    ],
+    "fast": [
+     "wrong_stop",
+     7,
+     [
+      0,
+      1,
+      -2
+     ]
+    ]
+   }
+  ]
+ },
+ "restartlive:pm2:2:sens_max_excursion_m50@cap50": {
+  "episodes": 640,
+  "real_exact": 0.9766,
+  "mismatches": 1,
+  "real_wall_sec": 55.7,
+  "examples": [
+   {
+    "vid": "vol_15",
+    "start": [
+     -2,
+     -2,
+     5
+    ],
+    "real": [
+     "success",
+     37,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "fast": [
+     "success",
+     21,
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "restartlive:pm2:2:sens_max_excursion_m50@cap15": {
+  "episodes": 640,
+  "real_exact": 0.6562,
+  "mismatches": 1,
+  "real_wall_sec": 38.0,
+  "examples": [
+   {
+    "vid": "vol_15",
+    "start": [
+     -2,
+     -2,
+     5
+    ],
+    "real": [
+     "wrong_stop",
+     15,
+     [
+      0,
+      -1,
+      5
+     ]
+    ],
+    "fast": [
+     "success",
+     15,
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "restartlive:pm2:2:sens_max_excursion_m50:clip2@cap50": {
+  "episodes": 640,
+  "real_exact": 0.9859,
+  "mismatches": 0,
+  "real_wall_sec": 56.9,
+  "examples": []
+ },
+ "restartlive:pm2:2:sens_max_excursion_m50:clip2@cap25": {
+  "episodes": 640,
+  "real_exact": 0.9469,
+  "mismatches": 0,
+  "real_wall_sec": 44.8,
+  "examples": []
+ },
+ "restartlive:pm2:2:sens_max_excursion_m50:clip3@cap25": {
+  "episodes": 640,
+  "real_exact": 0.9437,
+  "mismatches": 1,
+  "real_wall_sec": 47.8,
+  "examples": [
+   {
+    "vid": "vol_15",
+    "start": [
+     -2,
+     -2,
+     5
+    ],
+    "real": [
+     "wrong_stop",
+     24,
+     [
+      0,
+      0,
+      2
+     ]
+    ],
+    "fast": [
+     "success",
+     21,
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "cnnlive:pm2:clip3@cap15": {
+  "episodes": 640,
+  "real_exact": 0.7828,
+  "mismatches": 1,
+  "real_wall_sec": 34.8,
+  "examples": [
+   {
+    "vid": "vol_15",
+    "start": [
+     -2,
+     -2,
+     5
+    ],
+    "real": [
+     "wrong_stop",
+     15,
+     [
+      0,
+      -1,
+      5
+     ]
+    ],
+    "fast": [
+     "success",
+     15,
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ]
+ }
+}

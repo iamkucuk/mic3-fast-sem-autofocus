@@ -1,0 +1,126 @@
+{
+ "anchor_diffs_vs_committed_unified": {
+  "15": 0,
+  "25": 0,
+  "50": 0
+ },
+ "cap15_cand_vs_base_diffs": 0,
+ "cap50_cand_vs_base_diffs": 0,
+ "fail_loud_checks": {
+  "compute_physics_metrics:all_zero": "ValueError: compute_physics_metrics received a constant or all-zero frame (zero variance)",
+  "compute_physics_metrics:constant_128": "ValueError: compute_physics_metrics received a constant or all-zero frame (zero variance)",
+  "compute_physics_metrics:nan_frame": "ValueError: compute_physics_metrics received non-finite (NaN/Inf) pixel values",
+  "compute_physics_metrics:undersized": "ValueError: compute_physics_metrics expects 2-D image >= (16, 16), got shape=(8, 8)",
+  "pcp.describe:all_zero": "ValueError: pcp.describe received a constant or all-zero frame (zero variance)",
+  "pcp.describe:constant_128": "ValueError: pcp.describe received a constant or all-zero frame (zero variance)",
+  "pcp.describe:nan_frame": "ValueError: pcp.describe received non-finite (NaN/Inf) pixel values",
+  "pcp.describe:undersized": "ValueError: pcp.describe expects 2-D image >= (384, 384), got shape=(8, 8)"
+ },
+ "frozen_hashes": {
+  "anchor_unified_log": "ade831e272138c16134e942e8c7955ce1fd5ce89ffa14da0c79039508e8e82b0",
+  "jev_bundle": "bbd285c5eece0863ecc61e14ef1004abb765542e2c056853a40a2d23f203e83b",
+  "next4_unified_cnn_reachjump": "d0be5fd2e300dab161db345a57efe521bf5fae95b6f2b217efba47492ddbfafc",
+  "vendor_pcp_c3": "9727b78b92205df25e9c325e4dd2b0f5c64a02d71fc952ce96d5947a73f2e8ac"
+ },
+ "live_unmemoized_verification": {
+  "oob_cache_strict": true,
+  "unified_baseline": {
+   "calls": 4533,
+   "cpu_s": 112.449,
+   "episodes": 216,
+   "mismatches": 0,
+   "ms_per_call": 24.807,
+   "samples": []
+  },
+  "unified_cnn_reachjump_cap25": {
+   "calls": 4566,
+   "cpu_s": 110.076,
+   "episodes": 216,
+   "mismatches": 0,
+   "ms_per_call": 24.108,
+   "samples": []
+  },
+  "unified_cnn_reachjump_cap25_diff": {
+   "calls": 1098,
+   "cpu_s": 17.666,
+   "episodes": 54,
+   "mismatches": 0,
+   "ms_per_call": 16.089,
+   "samples": []
+  },
+  "volumes": [
+   "vol_18",
+   "vol_19",
+   "vol_20",
+   "vol_21",
+   "vol_22",
+   "vol_23",
+   "vol_24",
+   "vol_25",
+   "vol_26",
+   "vol_27",
+   "vol_28",
+   "vol_29",
+   "vol_30",
+   "vol_31",
+   "vol_01",
+   "vol_12",
+   "vol_16",
+   "vol_39"
+  ]
+ },
+ "n_volumes_opened": 40,
+ "output_sha256": {
+  "unified_baseline_full40_episodes.csv.gz": "ade831e272138c16134e942e8c7955ce1fd5ce89ffa14da0c79039508e8e82b0",
+  "unified_cnn_reachjump_cap25_full40_episodes.csv.gz": "a0eef07ebda11e3f4c28e8e4160be42905ef2a16c29bbc84806d73d3c0cf1d07"
+ },
+ "rows": {
+  "unified_baseline": 76038,
+  "unified_cnn_reachjump_cap25": 76038
+ },
+ "split": "full40",
+ "test14_volumes_opened": 14,
+ "volumes_opened": [
+  "vol_01",
+  "vol_02",
+  "vol_03",
+  "vol_04",
+  "vol_05",
+  "vol_06",
+  "vol_07",
+  "vol_08",
+  "vol_09",
+  "vol_10",
+  "vol_11",
+  "vol_12",
+  "vol_13",
+  "vol_14",
+  "vol_15",
+  "vol_16",
+  "vol_17",
+  "vol_18",
+  "vol_19",
+  "vol_20",
+  "vol_21",
+  "vol_22",
+  "vol_23",
+  "vol_24",
+  "vol_25",
+  "vol_26",
+  "vol_27",
+  "vol_28",
+  "vol_29",
+  "vol_30",
+  "vol_31",
+  "vol_32",
+  "vol_33",
+  "vol_34",
+  "vol_35",
+  "vol_36",
+  "vol_37",
+  "vol_38",
+  "vol_39",
+  "vol_40"
+ ],
+ "wall_s": 200.1
+}

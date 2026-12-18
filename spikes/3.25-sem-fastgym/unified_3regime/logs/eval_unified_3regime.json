@@ -1,0 +1,74 @@
+{
+ "escape_adopted_on_train26": "ring_r3_xy_ee",
+ "escape_candidate": "ring_r3_xy_ee",
+ "escape_cfg": {
+  "axes": [
+   1,
+   2
+  ],
+  "early_exit": true,
+  "min_rem": 15,
+  "radius": 3
+ },
+ "escape_nonfired_rows_differing_from_polish": 0,
+ "live_unmemoized_verification": {
+  "escape": {
+   "calls": 5692,
+   "cpu_s": 58.68412231000001,
+   "episodes": 270,
+   "fired": 123,
+   "mismatches": 0,
+   "ms_per_call": 10.31,
+   "samples": []
+  },
+  "unified": {
+   "calls": 4533,
+   "cpu_s": 83.51925805200003,
+   "episodes": 216,
+   "fired": 0,
+   "mismatches": 0,
+   "ms_per_call": 18.425,
+   "samples": []
+  },
+  "volumes": [
+   "vol_18",
+   "vol_19",
+   "vol_20",
+   "vol_21",
+   "vol_22",
+   "vol_23",
+   "vol_24",
+   "vol_25",
+   "vol_26",
+   "vol_27",
+   "vol_28",
+   "vol_29",
+   "vol_30",
+   "vol_31",
+   "vol_01",
+   "vol_12",
+   "vol_16",
+   "vol_39"
+  ]
+ },
+ "parity_vs_parent_logs": {
+  "cap15_vs_polish": [
+   25346,
+   0
+  ],
+  "cap25_vs_polish": [
+   25346,
+   0
+  ],
+  "cap50_vs_system1": [
+   25346,
+   0
+  ],
+  "samples": []
+ },
+ "rows": {
+  "escape": 76038,
+  "unified": 76038
+ },
+ "wall_s": 228.4
+}

@@ -1,0 +1,10 @@
+# Third-Party Components — Challenge 3.25 Frozen Qwen3.5-0.8B Jev Sub-Track
+
+This sub-track lives inside `spikes/3.25-sem-fastgym/qwen35_jev/`. The rows below are also in the repository-root `THIRD_PARTY.md`, which is the complete list for the whole repository.
+
+| Component | Source & Pinned Revision | License | How It Is Used Here | Attribution |
+|---|---|---|---|---|
+| `Qwen/Qwen3.5-0.8B` (`Qwen3_5ForConditionalGeneration`) | Hugging Face Hub `Qwen/Qwen3.5-0.8B`, pinned snapshot revision `2fc06364715b967f1860aea9cf38778875588b17`; safetensors SHA-256 `04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696` | Apache-2.0 | Frozen visual-language feature extractor loaded locally (`local_files_only=True`, `eval()`, `requires_grad_(False)`, `torch.no_grad()`). Weights are not redistributed. | Alibaba Qwen Team (`Qwen/Qwen3.5-0.8B`, Apache-2.0) |
+| SEM-FASTGym code (`sem_fastgym`, `scripts/afas_rl_v2.py`) | GitHub `zzy-kevin/SEM-FASTGym`, commit `95d5048c8623050ba747a8a16940952c23c87350` | MIT | Imported read-only at extraction/training time for micrograph rendering (`SEMSimulator`) and seeded start sampling. Not vendored. | Kevin Zhang, Magnus Ma, Luke Menezes, Yutong Liu, Yin Zhu, Masha Stanko, Zhi Yi Wang, Dian Yu, Jane Howe, Jason Hattrick-Simpers (University of Toronto) |
+| SEM-FASTGym V1.0 dataset | Zenodo DOI `10.5281/zenodo.25042491`, archive MD5 `8a190321e376e09bd40f53b28a421d70` | CC BY 4.0 | Read-only source micrographs; `artifacts/jev_heads_7fold.npz`, `artifacts/weight_parity_check.npz`, and `artifacts/episodes_qwen35_jev_seed0.csv.gz` are derived outputs. | Kevin Zhang, Jane Howe, Jason Hattrick-Simpers et al., University of Toronto (OCCAM); SEM-FASTGym V1.0, Hitachi SU7000 SEM, CC BY 4.0 |
+| PyTorch, Transformers, Torchvision, Accelerate, Pillow, NumPy, SciPy, OpenCV, ONNX Runtime, Gymnasium | PyPI | BSD-3 / Apache-2.0 / BSD-3 / Apache-2.0 / HPND / BSD-3 / BSD-3 / Apache-2.0 / MIT / MIT | Installed dependencies for extraction & head training. `replay_qwen35_jev.py` requires only Python standard library + NumPy. | Upstream package authors |

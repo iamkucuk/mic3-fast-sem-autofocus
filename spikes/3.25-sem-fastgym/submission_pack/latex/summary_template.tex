@@ -1,0 +1,137 @@
+\PassOptionsToPackage{table}{xcolor}
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[helvratio=0.90]{newtxtext}
+\usepackage{newtxmath}
+\usepackage[protrusion=true,expansion=true,stretch=15,shrink=25]{microtype}
+
+\usepackage[a4paper,top=1.8cm,bottom=1.8cm,left=1.8cm,right=1.8cm,footskip=0.7cm]{geometry}
+\usepackage{graphicx}
+\graphicspath{{../}}
+
+\usepackage{xcolor}
+\definecolor{accentBlue}{HTML}{0072B2}
+\definecolor{accentTeal}{HTML}{009E73}
+\definecolor{inkDark}{HTML}{111827}
+\definecolor{mutedText}{HTML}{4B5563}
+\definecolor{ruleGray}{HTML}{CBD5E1}
+\definecolor{rowTint}{HTML}{F2F7FB}
+\definecolor{headlineTint}{HTML}{E6F5F0}
+\definecolor{draftBg}{HTML}{FEF3C7}
+\definecolor{draftBorder}{HTML}{D97706}
+\definecolor{draftText}{HTML}{92400E}
+
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{titlesec}
+\usepackage{placeins}
+\usepackage{float}
+\usepackage[authoryear,round]{natbib}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[hidelinks]{hyperref}
+
+\DeclareUnicodeCharacter{2265}{\ensuremath{\ge}}
+\DeclareUnicodeCharacter{2014}{\textemdash}
+\DeclareUnicodeCharacter{2191}{\ensuremath{\uparrow}}
+\DeclareUnicodeCharacter{2193}{\ensuremath{\downarrow}}
+
+\color{inkDark}
+\linespread{0.90}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.6pt plus 0.4pt minus 0.3pt}
+\setlength{\aboverulesep}{0.8pt}
+\setlength{\belowrulesep}{0.8pt}
+\emergencystretch=1.2em
+\tolerance=1000
+\hbadness=2500
+
+\hyphenation{mi-cro-graph mi-cro-graphs as-tig-mat-ic as-tig-ma-tism au-to-fo-cus au-to-stig-ma-tion eigen-val-ue Le-ven-berg Mar-quardt re-in-force-ment SEM-FAST-Gym Auto-RASOR Deep-Focus MAP-FoSt}
+
+\DeclareCaptionFont{ninept}{\fontsize{9}{9.5}\selectfont}
+\captionsetup{
+  font={ninept,color=inkDark},
+  labelfont={bf,sf,color=accentBlue},
+  labelsep=colon,
+  justification=justified,
+  singlelinecheck=false,
+  hypcap=false,
+  skip=1.6pt
+}
+\captionsetup[table]{position=top,skip=1.6pt}
+\captionsetup[figure]{position=bottom,skip=1.6pt}
+
+\titleformat{\section}{\sffamily\bfseries\fontsize{10.3}{11.5}\selectfont\color{accentBlue}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{3.2pt plus 0.6pt minus 0.4pt}{1.2pt plus 0.2pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[R]{\sffamily\fontsize{7.5}{9}\selectfont\color{mutedText}\thepage\ / \pageref{LastPage}}
+
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.85}
+\setlength{\floatsep}{2.5pt plus 0.8pt minus 0.6pt}
+\setlength{\textfloatsep}{3.0pt plus 0.8pt minus 0.6pt}
+\setlength{\intextsep}{2.8pt plus 0.8pt minus 0.6pt}
+
+% Non-splitting floats placed exactly where SUMMARY_2PAGE.md puts them ([H], float package)
+\newenvironment{summaryfigure}{%
+  \begin{figure}[H]%
+  \centering
+}{%
+  \end{figure}%
+}
+
+\newenvironment{summarytable}{%
+  \begin{table}[H]%
+  \centering
+}{%
+  \end{table}%
+}
+
+% Compact one-column bibliography formatting
+\renewcommand{\bibsection}{%
+  \section*{References}%
+}
+\setlength{\bibsep}{0.1pt plus 0.1pt}
+\setlength{\bibhang}{0.8em}
+\renewcommand{\bibfont}{\fontsize{7.2}{7.9}\selectfont\color{inkDark}}
+
+\begin{document}
+
+% Title header block
+\noindent\begin{minipage}[b]{\textwidth}
+$if(draft_banner)$
+  {\sffamily\bfseries\fontsize{7.3}{8.5}\selectfont\fcolorbox{draftBorder}{draftBg}{\color{draftText}\strut\,$draft_banner$\,}}\par\vspace{1.6pt}
+$endif$
+$if(title)$
+  {\sffamily\bfseries\fontsize{13.0}{14.6}\selectfont\color{inkDark}$title$\par}
+$endif$
+$if(author)$
+  \vspace{1.0pt}{\sffamily\fontsize{9}{10.5}\selectfont\color{mutedText}$author$\par}
+$endif$
+  \vspace{1.6pt}{\color{accentBlue}\hrule height 1.0pt}
+\end{minipage}
+\par\vspace{2.5pt}
+
+$body$
+
+$if(has_references)$
+\bibliographystyle{apalike}
+$nocite_cmd$
+\bibliography{references}
+$endif$
+
+\end{document}

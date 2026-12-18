@@ -1,0 +1,179 @@
+{
+ "ba_larmor_live_ok": 143,
+ "mu_hc_v3_live_ok": 131,
+ "n_mismatches": 0,
+ "n_volumes": 17,
+ "per_vol": [
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 9,
+    "mu_hc_v3": 10
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_18"
+  },
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 9,
+    "mu_hc_v3": 8
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_19"
+  },
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 10,
+    "mu_hc_v3": 10
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_20"
+  },
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 1,
+    "mu_hc_v3": 0
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_21"
+  },
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 8,
+    "mu_hc_v3": 10
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_22"
+  },
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 8,
+    "mu_hc_v3": 10
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_23"
+  },
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 6,
+    "mu_hc_v3": 0
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_24"
+  },
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 9,
+    "mu_hc_v3": 6
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_25"
+  },
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 10,
+    "mu_hc_v3": 10
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_26"
+  },
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 10,
+    "mu_hc_v3": 10
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_27"
+  },
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 10,
+    "mu_hc_v3": 10
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_28"
+  },
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 10,
+    "mu_hc_v3": 10
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_29"
+  },
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 10,
+    "mu_hc_v3": 8
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_30"
+  },
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 10,
+    "mu_hc_v3": 10
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_31"
+  },
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 10,
+    "mu_hc_v3": 10
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_01"
+  },
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 9,
+    "mu_hc_v3": 9
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_08"
+  },
+  {
+   "mismatches": [],
+   "n_episodes": 20,
+   "n_ok_live": {
+    "ba_larmor_mu_hc": 4,
+    "mu_hc_v3": 0
+   },
+   "n_starts_per_ctrl": 10,
+   "vol": "vol_16"
+  }
+ ],
+ "total_live_episodes": 340
+}

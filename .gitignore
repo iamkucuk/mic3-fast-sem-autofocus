@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Secrets & local config (NEVER commit)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets.*
+credentials.*
+
+# OS & editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Large scratch artifacts (keep <100 MB sample data & recorded traces/ only)
+data/raw/
+tmp/
+*.dmg
+*.exe
+*.zip
+*.tar.gz

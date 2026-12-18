@@ -1,0 +1,96 @@
+{
+ "anchor_diffs_vs_committed_unified": {
+  "15": 0,
+  "25": 0,
+  "50": 0
+ },
+ "cap50_cand_vs_base_diffs": 0,
+ "fail_loud_checks": {
+  "compute_physics_metrics:all_zero": "ValueError: compute_physics_metrics received a constant or all-zero frame (zero variance)",
+  "compute_physics_metrics:constant_128": "ValueError: compute_physics_metrics received a constant or all-zero frame (zero variance)",
+  "compute_physics_metrics:nan_frame": "ValueError: compute_physics_metrics received non-finite (NaN/Inf) pixel values",
+  "compute_physics_metrics:undersized": "ValueError: compute_physics_metrics expects 2-D image >= (16, 16), got shape=(8, 8)",
+  "pcp.describe:all_zero": "ValueError: pcp.describe received a constant or all-zero frame (zero variance)",
+  "pcp.describe:constant_128": "ValueError: pcp.describe received a constant or all-zero frame (zero variance)",
+  "pcp.describe:nan_frame": "ValueError: pcp.describe received non-finite (NaN/Inf) pixel values",
+  "pcp.describe:undersized": "ValueError: pcp.describe expects 2-D image >= (384, 384), got shape=(8, 8)"
+ },
+ "frozen_hashes": {
+  "jev_bundle": "bbd285c5eece0863ecc61e14ef1004abb765542e2c056853a40a2d23f203e83b",
+  "vendor_pcp_c3": "9727b78b92205df25e9c325e4dd2b0f5c64a02d71fc952ce96d5947a73f2e8ac"
+ },
+ "live_unmemoized_verification": {
+  "oob_cache_strict": true,
+  "unified_baseline": {
+   "calls": 1407,
+   "cpu_s": 20.157,
+   "episodes": 60,
+   "mismatches": 0,
+   "ms_per_call": 14.327,
+   "samples": []
+  },
+  "unified_cnn_reachjump": {
+   "calls": 1405,
+   "cpu_s": 20.57,
+   "episodes": 60,
+   "mismatches": 0,
+   "ms_per_call": 14.64,
+   "samples": []
+  },
+  "unified_cnn_reachjump_diff": {
+   "calls": 528,
+   "cpu_s": 6.102,
+   "episodes": 30,
+   "mismatches": 0,
+   "ms_per_call": 11.557,
+   "samples": []
+  },
+  "volumes": [
+   "vol_01",
+   "vol_12",
+   "vol_14",
+   "vol_16",
+   "vol_39"
+  ]
+ },
+ "n_volumes_opened": 26,
+ "output_sha256": {
+  "unified_baseline_train26_episodes.csv.gz": "229e4ed553e2c1ebceb0bf3eddd70334fe1fe0a16f5afe6f2484ccd77cc361f1",
+  "unified_cnn_reachjump_train26_episodes.csv.gz": "44bf3e2f4caedfb3c7aea0db77fed5ae7e1f9cb6d75e8d26147de336e8d11464"
+ },
+ "rows": {
+  "unified_baseline": 45420,
+  "unified_cnn_reachjump": 45420
+ },
+ "split": "train26",
+ "test14_volumes_opened": 0,
+ "volumes_opened": [
+  "vol_01",
+  "vol_02",
+  "vol_03",
+  "vol_04",
+  "vol_05",
+  "vol_06",
+  "vol_07",
+  "vol_08",
+  "vol_09",
+  "vol_10",
+  "vol_11",
+  "vol_12",
+  "vol_13",
+  "vol_14",
+  "vol_15",
+  "vol_16",
+  "vol_17",
+  "vol_32",
+  "vol_33",
+  "vol_34",
+  "vol_35",
+  "vol_36",
+  "vol_37",
+  "vol_38",
+  "vol_39",
+  "vol_40"
+ ],
+ "wall_s": 184.4
+}

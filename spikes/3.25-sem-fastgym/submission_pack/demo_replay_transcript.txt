@@ -1,0 +1,47 @@
+# Real terminal output, captured by make_demo_capture.py --capture-replays
+# cwd: spikes/3.25-sem-fastgym   (all 11 stdlib replays; last 2 output lines shown)
+# judge_doc_assertions: 470
+
+$ env -i PATH=/usr/bin:/bin /usr/bin/python3 replay.py --replay
+  | Mutation test: cross-volume shuffled seam cache (gain <= 0) | PASS | max delta vs 24,915 = +0 across all 4 specs |
+  Replay finished in 3.19 s from logs/ (standard library only).
+  [exit 0]
+$ env -i PATH=/usr/bin:/bin /usr/bin/python3 replay_jev.py --replay
+  | Bar 3: Head-alone CPU latency (<2 ms), bundle (<200 KB), stdlib replay CPU time (<15 s), SHA-256 verified | PASS | head-alone mean 0.3714 ms (median 0.0652 ms; excludes upstream ONNX/phase-corr), bundle 74.36 KB, replay CPU 1.72 s (wall 1.72 s) |
+  SHA-256 integrity verified for all 5 committed artifacts; replay finished in 1.72 s CPU (1.72 s wall, stdlib only).
+  [exit 0]
+$ env -i PATH=/usr/bin:/bin /usr/bin/python3 pcp_fusion/replay_pcp_fusion.py --replay
+  | Train-26-only polish selection | full_then_polish_r1_me6 (0 Test-14 vols touched) |
+  | Replay CPU / wall time (< 15 s CPU cap) | 1.417 s CPU / 1.420 s wall (PASS) |
+  [exit 0]
+$ env -i PATH=/usr/bin:/bin /usr/bin/python3 unified_3regime/replay_unified_3regime.py --replay
+       full40:escape-polish:15: +0.00 [+0.00, +0.00]
+  REPLAY OK
+  [exit 0]
+$ env -i PATH=/usr/bin:/bin /usr/bin/python3 side_325_next5/replay_side_325_next5.py --replay
+    fail_loud_8_of_8                : PASS
+  [ALL PASS] Replay verified in 3.27s (stdlib only). VERDICT: KEEP
+  [exit 0]
+$ env -i PATH=/usr/bin:/bin /usr/bin/python3 fairness_rl_polish/replay_rl_polish.py --replay
+  Recorded anchor parity 0 of 76038 diffs; recorded live parity 0 of 432 mismatches
+  PASS (1.53 s CPU)
+  [exit 0]
+$ env -i PATH=/usr/bin:/bin /usr/bin/python3 day_cluster/day_cluster_bootstrap.py --replay
+    unified_minus_rl_rtb:15        2026-10-08 +34.76  2026-10-29 +29.59
+  REPLAY OK
+  [exit 0]
+$ env -i PATH=/usr/bin:/bin /usr/bin/python3 deepfocus5_loso/replay_deepfocus5.py --replay
+    LSO picks at cap 15: 2026-03-29=df5:all:rtb, 2026-04-03=df5:all:rtb, 2026-08-24=df5:all:rtb, 2026-08-27=df5:all:rtb, 2026-10-08=df5:all:rtb, 2026-10-29=df5:all:rtb, 2026-10-31=df5:all:rtb
+  PASS (0.34 s CPU)
+  [exit 0]
+$ env -i PATH=/usr/bin:/bin /usr/bin/python3 larmor_hysteresis_v2/replay_larmor_v2.py --replay
+    KT-9: KILL        {"abs_gap_pts": 5.53, "b14_h0_c50_pct": 88.92, "blind14_scored_by_v20_sha": "53e6d56", "blind14_touched_during_v20_tuning": false, "leak_free_rl_bundles": 6, "post_blind14_v21_controller_change": true, "t26_lodo_h0_c50_pct": 83.39, "v21_second_look_not_blind": true}
+  REPLAY PASSED
+  [exit 0]
+$ env -i PATH=/usr/bin:/bin /usr/bin/python3 -O side_325b/replay_side325b.py
+    KILL bars: {"kill1_opp_beats_ge_3_of_4": false, "opp_beats_counts": {"vendor_oneway_sweep": 0, "rl_dr_rtb_oos": 1, "rl_dr_phys_polish_oos": 0, "mu_hc_v3_tuned": 1}, "kill2_h0_lt_91": true, "kill3_par_gt_21": true, "any_kill": true}
+  SIDE-325B REPLAY PASSED
+  [exit 0]
+$ env -i PATH=/usr/bin:/bin /usr/bin/python3 -O organizer_baselines/replay_orgbase.py --replay
+  REPLAY PASS: 217 SHA-256 files verified | 8 upstream 5-fold methods recomputed | parity=25346/25346 (0 mismatches) | RESULTS.md assertions=79 | strongest_upstream_T14_c50=quadratic_line_search (83.79%) vs RL+RTB OOS (78.89%)
+  [exit 0]

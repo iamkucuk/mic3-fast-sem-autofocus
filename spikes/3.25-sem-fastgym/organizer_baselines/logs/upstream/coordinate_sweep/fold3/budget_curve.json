@@ -1,0 +1,186 @@
+{
+  "5": {
+    "macro": {
+      "success": 0.0,
+      "within_1": 0.0,
+      "wrong_spot": 0.0,
+      "never_terminate": 1.0,
+      "left_area": 0.0,
+      "landed": 0.008400580720877066,
+      "mean_frames": 5.0,
+      "mean_distinct": 5.0,
+      "mean_requests": 5.0
+    },
+    "per_grid_success": {
+      "vol_07": 0.0,
+      "vol_10": 0.0,
+      "vol_15": 0.0,
+      "vol_17": 0.0,
+      "vol_31": 0.0,
+      "vol_32": 0.0,
+      "vol_34": 0.0,
+      "vol_40": 0.0
+    }
+  },
+  "10": {
+    "macro": {
+      "success": 0.0,
+      "within_1": 0.0,
+      "wrong_spot": 0.0,
+      "never_terminate": 1.0,
+      "left_area": 0.0,
+      "landed": 0.03257167667504805,
+      "mean_frames": 10.0,
+      "mean_distinct": 9.0,
+      "mean_requests": 10.0
+    },
+    "per_grid_success": {
+      "vol_07": 0.0,
+      "vol_10": 0.0,
+      "vol_15": 0.0,
+      "vol_17": 0.0,
+      "vol_31": 0.0,
+      "vol_32": 0.0,
+      "vol_34": 0.0,
+      "vol_40": 0.0
+    }
+  },
+  "15": {
+    "macro": {
+      "success": 0.0,
+      "within_1": 0.0,
+      "wrong_spot": 0.0,
+      "never_terminate": 1.0,
+      "left_area": 0.0,
+      "landed": 0.07899736900552103,
+      "mean_frames": 15.0,
+      "mean_distinct": 13.0,
+      "mean_requests": 15.0
+    },
+    "per_grid_success": {
+      "vol_07": 0.0,
+      "vol_10": 0.0,
+      "vol_15": 0.0,
+      "vol_17": 0.0,
+      "vol_31": 0.0,
+      "vol_32": 0.0,
+      "vol_34": 0.0,
+      "vol_40": 0.0
+    }
+  },
+  "20": {
+    "macro": {
+      "success": 0.0,
+      "within_1": 0.0,
+      "wrong_spot": 0.0,
+      "never_terminate": 1.0,
+      "left_area": 0.0,
+      "landed": 0.12063373370554645,
+      "mean_frames": 20.0,
+      "mean_distinct": 16.829901037583145,
+      "mean_requests": 20.0
+    },
+    "per_grid_success": {
+      "vol_07": 0.0,
+      "vol_10": 0.0,
+      "vol_15": 0.0,
+      "vol_17": 0.0,
+      "vol_31": 0.0,
+      "vol_32": 0.0,
+      "vol_34": 0.0,
+      "vol_40": 0.0
+    }
+  },
+  "25": {
+    "macro": {
+      "success": 0.0,
+      "within_1": 0.0,
+      "wrong_spot": 0.0,
+      "never_terminate": 1.0,
+      "left_area": 0.0,
+      "landed": 0.19519065727438883,
+      "mean_frames": 25.0,
+      "mean_distinct": 20.318367474863635,
+      "mean_requests": 25.0
+    },
+    "per_grid_success": {
+      "vol_07": 0.0,
+      "vol_10": 0.0,
+      "vol_15": 0.0,
+      "vol_17": 0.0,
+      "vol_31": 0.0,
+      "vol_32": 0.0,
+      "vol_34": 0.0,
+      "vol_40": 0.0
+    }
+  },
+  "30": {
+    "macro": {
+      "success": 0.23720243148758355,
+      "within_1": 0.10957829146753016,
+      "wrong_spot": 0.6532192770448861,
+      "never_terminate": 0.0,
+      "left_area": 0.0,
+      "landed": 0.23720243148758355,
+      "mean_frames": 30.0,
+      "mean_distinct": 23.095349075500778,
+      "mean_requests": 30.0
+    },
+    "per_grid_success": {
+      "vol_07": 0.8279883381924198,
+      "vol_10": 0.0,
+      "vol_15": 0.1930879038317055,
+      "vol_17": 0.19478737997256515,
+      "vol_31": 0.24279835390946503,
+      "vol_32": 0.1755829903978052,
+      "vol_34": 0.06584362139917696,
+      "vol_40": 0.19753086419753085
+    }
+  },
+  "50": {
+    "macro": {
+      "success": 0.23720243148758355,
+      "within_1": 0.10957829146753016,
+      "wrong_spot": 0.6532192770448861,
+      "never_terminate": 0.0,
+      "left_area": 0.0,
+      "landed": 0.23720243148758355,
+      "mean_frames": 30.0,
+      "mean_distinct": 23.095349075500778,
+      "mean_requests": 30.0
+    },
+    "per_grid_success": {
+      "vol_07": 0.8279883381924198,
+      "vol_10": 0.0,
+      "vol_15": 0.1930879038317055,
+      "vol_17": 0.19478737997256515,
+      "vol_31": 0.24279835390946503,
+      "vol_32": 0.1755829903978052,
+      "vol_34": 0.06584362139917696,
+      "vol_40": 0.19753086419753085
+    }
+  },
+  "100": {
+    "macro": {
+      "success": 0.23720243148758355,
+      "within_1": 0.10957829146753016,
+      "wrong_spot": 0.6532192770448861,
+      "never_terminate": 0.0,
+      "left_area": 0.0,
+      "landed": 0.23720243148758355,
+      "mean_frames": 30.0,
+      "mean_distinct": 23.095349075500778,
+      "mean_requests": 30.0
+    },
+    "per_grid_success": {
+      "vol_07": 0.8279883381924198,
+      "vol_10": 0.0,
+      "vol_15": 0.1930879038317055,
+      "vol_17": 0.19478737997256515,
+      "vol_31": 0.24279835390946503,
+      "vol_32": 0.1755829903978052,
+      "vol_34": 0.06584362139917696,
+      "vol_40": 0.19753086419753085
+    }
+  }
+}

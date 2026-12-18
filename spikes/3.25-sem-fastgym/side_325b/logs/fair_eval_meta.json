@@ -1,0 +1,10 @@
+{
+  "split": "train26_nested_5day_lodo",
+  "blind14_touched": false,
+  "n_volumes": 26,
+  "n_pv_rows": 10920,
+  "n_start_rows": 847840,
+  "n_trace_rows": 13440,
+  "eval_wall_s": 3887.0,
+  "total_wall_s": 5722.5
+}

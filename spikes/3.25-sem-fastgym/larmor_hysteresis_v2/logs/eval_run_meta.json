@@ -1,0 +1,16 @@
+{
+ "frozen_params": {
+  "drop_min": 0.03,
+  "rho_thresh": 0.55,
+  "trust_tau": 5.0
+ },
+ "n015_archive_dir": "logs/archive/2026-12-16_corrupted_n015",
+ "n015_corrupted_rows_removed": true,
+ "n_b14_start_rows": 244944,
+ "n_kt7_rows": 144,
+ "n_kt8_rows": 32,
+ "n_pv_rows": 4560,
+ "n_trace_rows": 5152,
+ "selected_id": "r55_d30_t50",
+ "wall_s": 4037.9
+}

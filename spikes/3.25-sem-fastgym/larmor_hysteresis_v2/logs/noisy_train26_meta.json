@@ -1,0 +1,52 @@
+{
+ "blind14_touched": false,
+ "controllers": [
+  "ba_larmor_mu_hc",
+  "mu_hc_v3",
+  "ba2_pcp_polish",
+  "ba2_rl_rtb",
+  "pcp_polish",
+  "rl_rtb_oos"
+ ],
+ "frozen_params": {
+  "drop_min": 0.03,
+  "rho_thresh": 0.55,
+  "trust_tau": 5.0
+ },
+ "n_pv_rows": 468,
+ "regimes": [
+  "H0_n015",
+  "H1z_n015",
+  "H1p_n015"
+ ],
+ "split": "train26_only",
+ "volumes": [
+  "vol_01",
+  "vol_02",
+  "vol_03",
+  "vol_04",
+  "vol_05",
+  "vol_06",
+  "vol_07",
+  "vol_08",
+  "vol_09",
+  "vol_10",
+  "vol_11",
+  "vol_12",
+  "vol_13",
+  "vol_14",
+  "vol_15",
+  "vol_16",
+  "vol_17",
+  "vol_32",
+  "vol_33",
+  "vol_34",
+  "vol_35",
+  "vol_36",
+  "vol_37",
+  "vol_38",
+  "vol_39",
+  "vol_40"
+ ],
+ "wall_s": 911.9
+}

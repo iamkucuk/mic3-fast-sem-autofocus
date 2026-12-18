@@ -1,0 +1,30 @@
+{
+ "purpose": "Pre-registration of the zero-weight local-trap escape probe. Written and committed before the Train-26 tuning run and before any Blind-14 run of an escape candidate.",
+ "split_for_design": "Train-26 only (vol_01..17, vol_32..40; 15,140 starts per cap). The tuning script asserts it never loads a Blind-14 volume file.",
+ "base_controller": "PCP-C3 -> PhysicsAFAS polish, frozen handoff full_then_polish_r1_me6 (../pcp_fusion/controllers.py FROZEN_POLISH_CONFIG)",
+ "trigger": "PhysicsAFAS polish has converged (it would call sim.stop()) and sim.steps_remaining >= 15. At most one escape per episode.",
+ "escape_move": "Probe axis points best +/- radius*e_axis (axes listed per candidate), each coordinate clipped to the bounding box of frames already acquired in the episode, skipping points already acquired; keep a 2-step reserve; with early_exit stop probing at the first frame sharper than the best; then rerun PhysicsAFAS (default thresholds, max_excursion 6) with every acquired frame as prior; stop on the sharpest frame.",
+ "observables": "images (PhysicsAFAS fine-scale lambda_min score), episode-relative positions, sim.steps_remaining. No neural weights, no volume id, grid size, start offset, optimum or info flags.",
+ "candidates": [
+  {"name": "E0_off", "escape": null},
+  {"name": "ring_r2_zxy_ee", "escape": {"min_rem": 15, "radius": 2, "axes": [0, 1, 2], "early_exit": true}},
+  {"name": "ring_r3_zxy_ee", "escape": {"min_rem": 15, "radius": 3, "axes": [0, 1, 2], "early_exit": true}},
+  {"name": "ring_r4_zxy_ee", "escape": {"min_rem": 15, "radius": 4, "axes": [0, 1, 2], "early_exit": true}},
+  {"name": "ring_r3_xy_ee", "escape": {"min_rem": 15, "radius": 3, "axes": [1, 2], "early_exit": true}},
+  {"name": "ring_r3_zxy_full", "escape": {"min_rem": 15, "radius": 3, "axes": [0, 1, 2], "early_exit": false}}
+ ],
+ "reproduction_check": "E0_off must reproduce every Train-26 row of ../pcp_fusion/logs/pcp_polish_episodes.csv.gz (outcome, steps, final position) with 0 differences, or the run aborts.",
+ "gate_all_on_train26": [
+  "cap 15: every episode identical to E0_off (the trigger cannot fire: at most 14 steps remain)",
+  "cap 25: 0 hit->miss episodes versus E0_off",
+  "cap 50: left_area count not above E0_off",
+  "cap 50: net gain >= +15 exact successes (0.1 pts of 15,140)",
+  "cap 50: hit->miss episodes <= 10% of miss->hit episodes"
+ ],
+ "selection": "Among escape candidates that pass every gate, take the one with the most Train-26 cap-50 successes; tie-break by fewer cap-50 total steps, then smaller radius. If none passes, the escape is NOT adopted.",
+ "after_selection": "The Train-26 tuning log and the decision are committed. Then the Train-26-best candidate (adopted or not) is run once on all 40 volumes and reported; a non-adopted candidate is reported as a negative result only and is not added to any headline controller.",
+ "disclosures": [
+  "Blind-14 failure coordinates of the polish arm (vol_21, vol_24) are already listed in ../pcp_fusion/RESULTS.md section 4b and were seen by the designer before this design.",
+  "PhysicsAFAS itself was designed while viewing all 40 volumes."
+ ]
+}

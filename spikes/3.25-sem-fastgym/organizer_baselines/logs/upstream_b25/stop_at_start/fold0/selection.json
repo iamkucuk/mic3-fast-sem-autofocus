@@ -1,0 +1,18 @@
+{
+  "method": "stop_at_start",
+  "fold": 0,
+  "budget": 25,
+  "select_starts_per_grid": 96,
+  "chosen_index": 0,
+  "chosen_params": {},
+  "train_success_of_chosen": 0.0009765625,
+  "configs": [
+    {
+      "index": 0,
+      "params": {},
+      "train_success": 0.0009765625,
+      "train_mean_frames": 1.0,
+      "train_truncated": 0.0
+    }
+  ]
+}

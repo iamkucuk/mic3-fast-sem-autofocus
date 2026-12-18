@@ -1,0 +1,65 @@
+{
+ "format": "weights stored float16, Cast to float32 inside the graph; compute float32; opset 17; input 'x' [b,3,320,320]",
+ "source": "runs/cnn/cnn_pm2_<session>.onnx (fp32, logs/cnn_colab_run.json)",
+ "files": {
+  "cnn_pm2_2026-03-29.fp16.onnx": {
+   "bytes": 3989932,
+   "sha256": "0ad2d93b7c9af4d92eaa4d18316aac2334025566027a52e0c107c37dec354778"
+  },
+  "cnn_pm2_2026-04-03.fp16.onnx": {
+   "bytes": 3989932,
+   "sha256": "3ab5591c725042c3ce332b97823fe9d352d2ad14a0204fcddf63b4dd84d6a02b"
+  },
+  "cnn_pm2_2026-08-24.fp16.onnx": {
+   "bytes": 3989932,
+   "sha256": "e3c58d35ca72d8a3635ef283c87a13c39014cbbc276455e9719a43b778f06c73"
+  },
+  "cnn_pm2_2026-08-27.fp16.onnx": {
+   "bytes": 3989932,
+   "sha256": "80da17afb3a5cb3ed62dd7f57a96b64d1252a294850568bf3177230e80ecabf8"
+  },
+  "cnn_pm2_2026-10-08.fp16.onnx": {
+   "bytes": 3989932,
+   "sha256": "a3dae9c3b1c31493f74512bc7b3cda060a4188aae7311a51d26f817c165a4386"
+  },
+  "cnn_pm2_2026-10-29.fp16.onnx": {
+   "bytes": 3989932,
+   "sha256": "63a9d3ab16d31ba24844d0c6253838daadbdfd57540cd463066f7f003dda5f6f"
+  },
+  "cnn_pm2_2026-10-31.fp16.onnx": {
+   "bytes": 3989932,
+   "sha256": "cd90acb465f63c9a751ac556718a593ee13ba25c34760fa37a828ef96e73ddaf"
+  }
+ },
+ "parity_real_frames": {
+  "fp32": {
+   "starts": 4933,
+   "rounded_jump_differs_from_colab_gpu_table": 5,
+   "rounded_jump_differs_from_local_fp32": 0,
+   "max_abs_diff_vs_gpu_grid_units": 0.0041
+  },
+  "fp16": {
+   "starts": 4933,
+   "rounded_jump_differs_from_colab_gpu_table": 11,
+   "rounded_jump_differs_from_local_fp32": 14,
+   "max_abs_diff_vs_gpu_grid_units": 0.0078
+  },
+  "int8": {
+   "starts": 4933,
+   "rounded_jump_differs_from_colab_gpu_table": 353,
+   "rounded_jump_differs_from_local_fp32": 354,
+   "max_abs_diff_vs_gpu_grid_units": 0.3229
+  }
+ },
+ "total_bytes": 27929524,
+ "parity_volumes": [
+  "2026-03-29:vol_01",
+  "2026-04-03:vol_08",
+  "2026-08-24:vol_14",
+  "2026-08-27:vol_16",
+  "2026-10-08:vol_18",
+  "2026-10-29:vol_25",
+  "2026-10-31:vol_32"
+ ],
+ "int8_note": "INT8 dynamic quantisation (onnxruntime quantize_dynamic, QInt8 weights) changed 353 of 4,933 rounded jumps; rejected, not shipped."
+}

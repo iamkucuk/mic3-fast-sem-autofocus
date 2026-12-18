@@ -1,0 +1,589 @@
+{
+ "physics_configs": {
+  "default": {},
+  "sens_stride2_gain_thresh_m50": {
+   "stride2_gain_thresh": 0.02
+  },
+  "sens_stride2_gain_thresh_p50": {
+   "stride2_gain_thresh": 0.06
+  },
+  "sens_diag_asym_thresh_m50": {
+   "diag_asym_thresh": 0.06
+  },
+  "sens_diag_asym_thresh_p50": {
+   "diag_asym_thresh": 0.18
+  },
+  "sens_diag_peak_asym_thresh_m50": {
+   "diag_peak_asym_thresh": 0.1
+  },
+  "sens_diag_peak_asym_thresh_p50": {
+   "diag_peak_asym_thresh": 0.3
+  },
+  "sens_lmax_shoulder_thresh_m50": {
+   "lmax_shoulder_thresh": 0.04
+  },
+  "sens_lmax_shoulder_thresh_p50": {
+   "lmax_shoulder_thresh": 0.12
+  },
+  "sens_coarse_pull_thresh_m50": {
+   "coarse_pull_thresh": 0.05
+  },
+  "sens_coarse_pull_thresh_p50": {
+   "coarse_pull_thresh": 0.15
+  },
+  "sens_coarse_climb_gain_m50": {
+   "coarse_climb_gain": 0.025
+  },
+  "sens_coarse_climb_gain_p50": {
+   "coarse_climb_gain": 0.075
+  },
+  "sens_diag2_asym_thresh_m50": {
+   "diag2_asym_thresh": 0.07
+  },
+  "sens_diag2_asym_thresh_p50": {
+   "diag2_asym_thresh": 0.21
+  },
+  "sens_shoulder_coarse_tol_m50": {
+   "shoulder_coarse_tol": 0.01
+  },
+  "sens_shoulder_coarse_tol_p50": {
+   "shoulder_coarse_tol": 0.03
+  },
+  "sens_coarse_fine_drop_tol_m50": {
+   "coarse_fine_drop_tol": 0.06
+  },
+  "sens_coarse_fine_drop_tol_p50": {
+   "coarse_fine_drop_tol": 0.18
+  },
+  "sens_max_excursion_m50": {
+   "max_excursion": 3
+  },
+  "sens_max_excursion_p50": {
+   "max_excursion": 9
+  },
+  "sens_coarse_push_steps_m50": {
+   "coarse_push_steps": 2
+  },
+  "sens_coarse_push_steps_p50": {
+   "coarse_push_steps": 4
+  },
+  "abl_no_diagonal": {
+   "use_diagonal_escape": false
+  },
+  "abl_no_shoulder": {
+   "use_shoulder_escape": false
+  },
+  "abl_no_coarse": {
+   "use_coarse_escape": false
+  },
+  "abl_no_escapes": {
+   "use_diagonal_escape": false,
+   "use_shoulder_escape": false,
+   "use_coarse_escape": false
+  },
+  "score_single_s2": {
+   "_score": "s2"
+  },
+  "score_polar_total": {
+   "_score": "polar"
+  },
+  "grid_0.5_0.5_0.5_0.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_0.5_0.5_0.5_1": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_0.5_0.5_0.5_1.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_0.5_0.5_1_0.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_0.5_0.5_1_1": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_0.5_0.5_1_1.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_0.5_0.5_1.5_0.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_0.5_0.5_1.5_1": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_0.5_0.5_1.5_1.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_0.5_1_0.5_0.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_0.5_1_0.5_1": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_0.5_1_0.5_1.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_0.5_1_1_0.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_0.5_1_1_1": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_0.5_1_1_1.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_0.5_1_1.5_0.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_0.5_1_1.5_1": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_0.5_1_1.5_1.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_0.5_1.5_0.5_0.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_0.5_1.5_0.5_1": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_0.5_1.5_0.5_1.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_0.5_1.5_1_0.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_0.5_1.5_1_1": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_0.5_1.5_1_1.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_0.5_1.5_1.5_0.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_0.5_1.5_1.5_1": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_0.5_1.5_1.5_1.5": {
+   "stride2_gain_thresh": 0.02,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1_0.5_0.5_0.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1_0.5_0.5_1": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1_0.5_0.5_1.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1_0.5_1_0.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1_0.5_1_1": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1_0.5_1_1.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1_0.5_1.5_0.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1_0.5_1.5_1": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1_0.5_1.5_1.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1_1_0.5_0.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1_1_0.5_1": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1_1_0.5_1.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1_1_1_0.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1_1_1_1.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1_1_1.5_0.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1_1_1.5_1": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1_1_1.5_1.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1_1.5_0.5_0.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1_1.5_0.5_1": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1_1.5_0.5_1.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1_1.5_1_0.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1_1.5_1_1": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1_1.5_1_1.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1_1.5_1.5_0.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1_1.5_1.5_1": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1_1.5_1.5_1.5": {
+   "stride2_gain_thresh": 0.04,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1.5_0.5_0.5_0.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1.5_0.5_0.5_1": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1.5_0.5_0.5_1.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1.5_0.5_1_0.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1.5_0.5_1_1": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1.5_0.5_1_1.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1.5_0.5_1.5_0.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1.5_0.5_1.5_1": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1.5_0.5_1.5_1.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.06,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1.5_1_0.5_0.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1.5_1_0.5_1": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1.5_1_0.5_1.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1.5_1_1_0.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1.5_1_1_1": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1.5_1_1_1.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1.5_1_1.5_0.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1.5_1_1.5_1": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1.5_1_1.5_1.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.12,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1.5_1.5_0.5_0.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1.5_1.5_0.5_1": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1.5_1.5_0.5_1.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.1,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1.5_1.5_1_0.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1.5_1.5_1_1": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1.5_1.5_1_1.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.2,
+   "lmax_shoulder_thresh": 0.12
+  },
+  "grid_1.5_1.5_1.5_0.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.04
+  },
+  "grid_1.5_1.5_1.5_1": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.08
+  },
+  "grid_1.5_1.5_1.5_1.5": {
+   "stride2_gain_thresh": 0.06,
+   "diag_asym_thresh": 0.18,
+   "diag_peak_asym_thresh": 0.3,
+   "lmax_shoulder_thresh": 0.12
+  }
+ },
+ "headline_methods": [
+  "phys:default",
+  "rl_raw",
+  "rl_upstream",
+  "rl_rtb",
+  "quadls_polar",
+  "jump:pd_phys:pm2",
+  "jump:pd_cal:pm2",
+  "jump:pd_phys_zonly:pm2",
+  "jump:cnn_pm2:pm2",
+  "jump:cnn_p2:p2",
+  "jump:pd_phys:pm2:sens_max_excursion_m50",
+  "jump:cnn_pm2:pm2:sens_max_excursion_m50",
+  "jump:cnn_p2:p2:sens_max_excursion_m50",
+  "phys:sens_max_excursion_m50"
+ ],
+ "missing": [],
+ "episode_cell_format": "<outcome S|W|T|L><steps>.<path_l1>.<final_l1>[h = harness called stop()]"
+}

@@ -1,0 +1,48 @@
+# Fast, low-dose SEM autofocus and autostigmation via physics-guided jumps
+
+## 1. The problem and what is new
+
+Every micrograph a scanning electron microscope (SEM) acquires during focusing adds electron dose to beam-sensitive specimens. Because defocus and two-axis astigmatism interact in three dimensions, single-axis sweeps get trapped on false sharpness ridges caused by anisotropic sample texture. To cut focusing dose without specimen-specific training, I built a training-free controller that cancels unknown texture through polar Fourier ratios and jumps across all three axes at once before running local sharpness polish (Figure 1). I evaluate this system on the zero-lag SEM-FASTGym benchmark, which replays recorded Hitachi SU7000 focus-stigmation volumes under tight acquisition budgets of up to 50 frames.
+
+Existing SEM focusing methods struggle when frame budgets tighten or specimen texture varies. Classical Fourier and defocus-pair approaches—including Ong et al. (1997), Batten (2000), and Binding et al. (2013)—reach at most 28.03% exact focus at 50 frames on the evaluation volumes. Quadratic line search (Zhang et al., 2026) works well with generous budgets, yet its single-axis sweeps collapse to 8.99% exact focus when capped at 25 frames. Learned policies such as the out-of-sample SEM-FASTGym reinforcement-learning baseline also trail at tight budgets, and transferred Bayesian optimization (Pattison et al., 2025) and 5-crop DeepFocus retrained at 32% of its schedule (Schubert et al., 2024) reach only 25.15% and 28.45% at 50 frames (Table 1).
+
+![](figures/fig1_system_diagram.png)
+
+**Figure 1.** The training-free controller turns a blurred, astigmatic micrograph into exact focus in three physical stages without learned weights. Shown is the training-free variant on median-gain Volume 31 from start (-2, +4, -4) to illustrate the texture-canceling pipeline used alone below 20 frames and as the polish core at all budgets. (a) Unmodified blurry start micrograph (388 by 388 pixels, 8-bit 0 to 255, 100-pixel scale bar). (b) Polar Fourier log-spectral ratio between a focus probe and the start frame (47 radial rings by 12 angles; colorbar -2.4 to +2.4). (c) Two-dimensional (z, x) projection (y moves from -4 to 0; 21 frames total) of the three-dimensional blur-model jump (teal) and sharpness polish over real sharpness contours versus quadratic line search (Zhang et al., 2026) stalling at (-4, +4) in 8 frames (dashed orange). (d) Structure-tensor sharpness map at y = 0 (log minimum eigenvalue 3.5 to 5.1; white circles mark four cardinal checks around the verified peak star). (e) Sharp output at exact focus (0, 0, 0). The bottom row shows the budget switch: training-free below 20 frames, a trained jump-network warm start at 20 to 37 frames, and the jump network into sharpness polish at 38 frames and above.
+
+## 2. How the controller works stage by stage
+
+The training-free controller uses no learned weights and runs in 9.47 ms per call on one central processing unit (CPU) thread, reading only the current micrograph, its step offset from start, and the remaining frame budget (Figure 1). First, it takes a polar fast Fourier transform of each micrograph and forms pairwise log-spectral ratios across frames, canceling unknown specimen texture to isolate isotropic blur and directional elongation (Figure 1b). Second, because astigmatic elongation flips sign across focus, a single focus probe on a resolved start—or three axis probes when heavily blurred—lets a smooth blur-covariance fit jump simultaneously across defocus and both stigmation axes (Figure 1c). Third, local sharpness polish reuses every acquired frame and maximizes the smaller eigenvalue of a multi-scale gradient structure tensor, scoring astigmatic line-focus ridges below a round beam while checking six neighbors before stopping on the sharpest frame (Figure 1d and Figure 1e).
+
+When at least 20 frames are available, a combined controller adds a compact jump network trained leave-one-session-out across the 7 recording sessions. Below that threshold, it runs the training-free controller alone, whereas from 20 to 37 frames the network provides a reach-clipped warm start from a three-frame focus bracket ahead of the training-free controller. At 38 frames and above, the network jumps straight into local sharpness polish, running in 24.11 ms per call on one CPU thread.
+
+## 3. Headline results on the zero-lag SEM-FASTGym protocol
+
+Across the development evaluation set, both controllers reach exact focus far more often than every baseline at all three frame budgets (Figure 2, Figure 3, Table 1). At the standard 50-frame budget, the training-free controller outperforms quadratic line search (Zhang et al., 2026) by +10.75 percentage points while using fewer frames on average. Adding the jump network lifts the combined controller to 97.06% exact focus on the evaluation volumes, and to 98.30% across the full dataset. Cutting the budget to 25 frames reveals the steepest gap: the training-free controller still achieves 92.55% exact focus, surpassing quadratic line search at twice the frame budget.
+
+To test whether local sharpness polish alone explains the lead, I gave the out-of-sample SEM-FASTGym reinforcement-learning baseline the exact same polish stage. That equal-footing control improves the reinforcement-learning baseline substantially, yet the training-free controller still leads by +7.63 percentage points at 50 frames (Figure 3b, Table 1). The advantage widens as the budget tightens, reaching +33.97 percentage points at 15 frames, where the polished reinforcement-learning baseline falls to 45.42%.
+
+![](figures/fig2_micrograph_sidebyside.png)
+
+**Figure 2.** On a median-gain specimen, the training-free controller reaches exact focus in 21 frames while quadratic line search stalls off focus. Unmodified Hitachi SU7000 micrographs from Volume 31 (rank 8 of 14 by 50-frame gain, +0.82 percentage points over quadratic line search; 15,000x magnification, 30 digital-to-analog converter units per step, raw 8-bit 0 to 255 counts, zero contrast stretching, 100-pixel scale bars); the training-free variant is shown to illustrate the core zero-weight method. (a) Median-distance start where quadratic line search fails: (-2, +4, -4) steps (L1 distance 10). (b) Quadratic line search (Zhang et al., 2026) stalls at (-4, +4, -4) after 8 frames (L1 distance 12). (c) The training-free controller reaches exact focus (0, 0, 0) in 21 frames.
+
+![](figures/fig3_headline_comparison.png)
+
+**Figure 3.** Both controllers outperform every baseline across 50-, 25-, and 15-frame budgets, and every 95% paired bootstrap interval in panel b lies above zero (10,206 development starts on the 14 evaluation volumes). (a) Exact-optimum success across budgets (teal marks the combined controller at 50 frames; it uses the jump network warm start at 25 frames and matches the training-free controller below 20 frames). (b) Paired gains in percentage points with 95% paired 14-volume bootstrap intervals (10,000 resamples) and volumes won of 14; dashed orange line marks zero.
+
+**Table 1.** The training-free and combined controllers reach exact focus more often than every baseline at 50, 25, and 15 frames on the 14 evaluation volumes. Higher values are better (↑). Results cover 10,206 development starts under the unchanged zero-lag protocol; 50-frame 95% intervals and volume wins compare against quadratic line search (Zhang et al., 2026) via paired 14-volume bootstrap (10,000 resamples). MAPFoSt, BEACON (Bayesian optimization), 5-crop DeepFocus (32% training schedule), and SEM-FASTGym reinforcement learning (out-of-sample on 26 volumes) use return-to-best wrappers; the combined controller adds the 7-fold jump network at 20 frames and above. Full 40-volume tables live in the README.
+
+| Controller | 50 frames (% ↑) | 25 frames (% ↑) | 15 frames (% ↑) | Gain vs line search (pp ↑) | 95% interval (pp) | Volumes won |
+|---|---:|---:|---:|---:|---:|---:|
+| MAPFoSt (Binding et al., 2013) | 11.39 | 11.39 | 8.69 | - | - | - |
+| BEACON (Pattison et al., 2025) | 25.15 | 14.83 | 3.65 | - | - | - |
+| 5-crop DeepFocus (Schubert et al., 2024) | 28.45 | 23.19 | 12.99 | - | - | - |
+| SEM-FASTGym reinforcement learning | 78.89 | 74.31 | 44.99 | - | - | - |
+| Quadratic line search (Zhang et al., 2026) | 83.79 | 8.99 | 0.14 | Baseline | - | - |
+| SEM-FASTGym reinforcement learning + sharpness polish | 86.91 | 79.35 | 45.42 | - | - | - |
+| **Training-free controller (0 weights)** | **94.54** | **92.55** | **79.39** | **+10.75** | **+3.37 to +19.66** | **9 of 14** |
+| **Combined controller** | **97.06** | **94.34** | **79.39** | **+13.27** | **+4.74 to +23.04** | **10 of 14** |
+
+## 4. Practical impact and offline verification
+
+For microscopists imaging beam-sensitive samples, focusing reliably under a 25-frame cap on one CPU thread cuts electron exposure without requiring graphics hardware or specimen retraining. Even at that tight cap, the training-free controller averages 19.86 frames per run versus 28.93 frames for quadratic line search at double the budget. To verify that logged tables match live execution, I ran 216 unmemoized simulator episodes for each controller across 18 volumes and confirmed zero mismatches against offline logs, while corrupted frames raise explicit errors. Eleven standard-library Python replay scripts verify SHA-256 hashes and recompute every benchmark table offline (see README quickstart commands). Code (MIT) and logs: https://github.com/iamkucuk/mic3-fast-sem-autofocus; dataset CC BY 4.0 (SEM-FASTGym V1.0, University of Toronto OCCAM).

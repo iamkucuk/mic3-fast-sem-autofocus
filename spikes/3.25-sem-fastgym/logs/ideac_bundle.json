@@ -1,0 +1,79 @@
+{
+ "n_files": 14,
+ "total_bytes": 14672812,
+ "total_mb_decimal": 14.67,
+ "total_mib": 13.99,
+ "live_demo_vol_25_parity": {
+  "n_real_frames_checked": 10,
+  "rotations_per_frame": 4,
+  "max_abs_emb_diff_vs_gpu_cache": 0.00774,
+  "max_abs_stat_diff_vs_gpu_cache": 0.0,
+  "cpu_sec_for_10frames_4rot": 0.52,
+  "sample_pair_out": [
+   2.3801,
+   -0.3197,
+   2.4133,
+   0.8258,
+   -0.8935,
+   0.6475
+  ]
+ },
+ "files": {
+  "idea_c_enc_2026-03-29.fp16.onnx": {
+   "bytes": 1886063,
+   "sha256": "2ba671a77baf37169efda118ab3ca3723352d061d398228413547419305dbf6e"
+  },
+  "idea_c_enc_2026-04-03.fp16.onnx": {
+   "bytes": 1886063,
+   "sha256": "ecae3ee517d32c7a8f2a72c47565ff177014faee788c433f8c7ba557394dafba"
+  },
+  "idea_c_enc_2026-08-24.fp16.onnx": {
+   "bytes": 1886063,
+   "sha256": "bf7af99e55e0939dd5b5f9ad1e4b05897c9b6aedeafeebaeff2cc0a30a127061"
+  },
+  "idea_c_enc_2026-08-27.fp16.onnx": {
+   "bytes": 1886063,
+   "sha256": "ed4862b43deacd186855502d2594df82bba929e15fa605e48018f629e10b381f"
+  },
+  "idea_c_enc_2026-10-08.fp16.onnx": {
+   "bytes": 1886063,
+   "sha256": "fd7070676a1aac8a2eeb3602c376fef2e45e951ab0346dbce81ffec361e51b9f"
+  },
+  "idea_c_enc_2026-10-29.fp16.onnx": {
+   "bytes": 1886063,
+   "sha256": "1dca1865c7c78cb9729e1e23de7bfcec8417f3428f8f15f3aa5a213d5e5ba706"
+  },
+  "idea_c_enc_2026-10-31.fp16.onnx": {
+   "bytes": 1886063,
+   "sha256": "85d8d82de77b633d3f525a3cbc81310792718ecb5ca6ac17a51b9aad5913c868"
+  },
+  "idea_c_head_2026-03-29.fp16.onnx": {
+   "bytes": 210053,
+   "sha256": "f43eebbff3cc8eb9fd44f53511934dbb02123d2d183a0a38fa37ee53f5045ec7"
+  },
+  "idea_c_head_2026-04-03.fp16.onnx": {
+   "bytes": 210053,
+   "sha256": "f53346b7364d7444b5a6b70e58a2eb4df8450e110bf7b177e5d27b0985eea416"
+  },
+  "idea_c_head_2026-08-24.fp16.onnx": {
+   "bytes": 210053,
+   "sha256": "5cd9ee6c03bca29883862307435bd4e4c983d44b0954fdbe6fdf6b6e756e672e"
+  },
+  "idea_c_head_2026-08-27.fp16.onnx": {
+   "bytes": 210053,
+   "sha256": "4778ead7ff74235e390b66758e657508c8539f9b448ab532637ac06ff490b77f"
+  },
+  "idea_c_head_2026-10-08.fp16.onnx": {
+   "bytes": 210053,
+   "sha256": "6d5a581c7b614939d75d00f38df4b5d2f1da4bf3a88b81552b65ad7b81202f46"
+  },
+  "idea_c_head_2026-10-29.fp16.onnx": {
+   "bytes": 210053,
+   "sha256": "ee2905dfa9d3e26fc05078c1f8363ef2bda0daf712cc921cf2df9b42668e2a5b"
+  },
+  "idea_c_head_2026-10-31.fp16.onnx": {
+   "bytes": 210053,
+   "sha256": "0a3464a73efcdbd2561d70cdabd215edaf820a8916dd869b4580ea8196094374"
+  }
+ }
+}

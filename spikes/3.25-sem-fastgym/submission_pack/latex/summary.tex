@@ -1,0 +1,303 @@
+\PassOptionsToPackage{table}{xcolor}
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[helvratio=0.90]{newtxtext}
+\usepackage{newtxmath}
+\usepackage[protrusion=true,expansion=true,stretch=15,shrink=25]{microtype}
+
+\usepackage[a4paper,top=1.8cm,bottom=1.8cm,left=1.8cm,right=1.8cm,footskip=0.7cm]{geometry}
+\usepackage{graphicx}
+\graphicspath{{../}}
+
+\usepackage{xcolor}
+\definecolor{accentBlue}{HTML}{0072B2}
+\definecolor{accentTeal}{HTML}{009E73}
+\definecolor{inkDark}{HTML}{111827}
+\definecolor{mutedText}{HTML}{4B5563}
+\definecolor{ruleGray}{HTML}{CBD5E1}
+\definecolor{rowTint}{HTML}{F2F7FB}
+\definecolor{headlineTint}{HTML}{E6F5F0}
+\definecolor{draftBg}{HTML}{FEF3C7}
+\definecolor{draftBorder}{HTML}{D97706}
+\definecolor{draftText}{HTML}{92400E}
+
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{titlesec}
+\usepackage{placeins}
+\usepackage{float}
+\usepackage[authoryear,round]{natbib}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[hidelinks]{hyperref}
+
+\DeclareUnicodeCharacter{2265}{\ensuremath{\ge}}
+\DeclareUnicodeCharacter{2014}{\textemdash}
+\DeclareUnicodeCharacter{2191}{\ensuremath{\uparrow}}
+\DeclareUnicodeCharacter{2193}{\ensuremath{\downarrow}}
+
+\color{inkDark}
+\linespread{0.90}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.6pt plus 0.4pt minus 0.3pt}
+\setlength{\aboverulesep}{0.8pt}
+\setlength{\belowrulesep}{0.8pt}
+\emergencystretch=1.2em
+\tolerance=1000
+\hbadness=2500
+
+\hyphenation{mi-cro-graph mi-cro-graphs as-tig-mat-ic as-tig-ma-tism au-to-fo-cus au-to-stig-ma-tion eigen-val-ue Le-ven-berg Mar-quardt re-in-force-ment SEM-FAST-Gym Auto-RASOR Deep-Focus MAP-FoSt}
+
+\DeclareCaptionFont{ninept}{\fontsize{9}{9.5}\selectfont}
+\captionsetup{
+  font={ninept,color=inkDark},
+  labelfont={bf,sf,color=accentBlue},
+  labelsep=colon,
+  justification=justified,
+  singlelinecheck=false,
+  hypcap=false,
+  skip=1.6pt
+}
+\captionsetup[table]{position=top,skip=1.6pt}
+\captionsetup[figure]{position=bottom,skip=1.6pt}
+
+\titleformat{\section}{\sffamily\bfseries\fontsize{10.3}{11.5}\selectfont\color{accentBlue}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{3.2pt plus 0.6pt minus 0.4pt}{1.2pt plus 0.2pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[R]{\sffamily\fontsize{7.5}{9}\selectfont\color{mutedText}\thepage\ / \pageref{LastPage}}
+
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.85}
+\setlength{\floatsep}{2.5pt plus 0.8pt minus 0.6pt}
+\setlength{\textfloatsep}{3.0pt plus 0.8pt minus 0.6pt}
+\setlength{\intextsep}{2.8pt plus 0.8pt minus 0.6pt}
+
+% Non-splitting floats placed exactly where SUMMARY_2PAGE.md puts them ([H], float package)
+\newenvironment{summaryfigure}{%
+  \begin{figure}[H]%
+  \centering
+}{%
+  \end{figure}%
+}
+
+\newenvironment{summarytable}{%
+  \begin{table}[H]%
+  \centering
+}{%
+  \end{table}%
+}
+
+% Compact one-column bibliography formatting
+\renewcommand{\bibsection}{%
+  \section*{References}%
+}
+\setlength{\bibsep}{0.1pt plus 0.1pt}
+\setlength{\bibhang}{0.8em}
+\renewcommand{\bibfont}{\fontsize{7.2}{7.9}\selectfont\color{inkDark}}
+
+\begin{document}
+
+% Title header block
+\noindent\begin{minipage}[b]{\textwidth}
+  {\sffamily\bfseries\fontsize{13.0}{14.6}\selectfont\color{inkDark}Fast,
+low-dose SEM autofocus and autostigmation via physics-guided jumps\par}
+  \vspace{1.6pt}{\color{accentBlue}\hrule height 1.0pt}
+\end{minipage}
+\par\vspace{2.5pt}
+
+\section*{1. The problem and what is new}
+
+Every micrograph a scanning electron microscope (SEM) acquires during
+focusing adds electron dose to beam-sensitive specimens. Because defocus
+and two-axis astigmatism interact in three dimensions, single-axis
+sweeps get trapped on false sharpness ridges caused by anisotropic
+sample texture. To cut focusing dose without specimen-specific training,
+I built a training-free controller that cancels unknown texture through
+polar Fourier ratios and jumps across all three axes at once before
+running local sharpness polish (Figure~\ref{fig:1}). I evaluate this
+system on the zero-lag SEM-FASTGym benchmark, which replays recorded
+Hitachi SU7000 focus-stigmation volumes under tight acquisition budgets
+of up to 50 frames.
+
+Existing SEM focusing methods struggle when frame budgets tighten or
+specimen texture varies. Classical Fourier and defocus-pair
+approaches---including Ong et al.~(1997), Batten (2000), and Binding et
+al.~(2013)---reach at most 28.03\% exact focus at 50 frames on the
+evaluation volumes. Quadratic line search (Zhang et al., 2026) works
+well with generous budgets, yet its single-axis sweeps collapse to
+8.99\% exact focus when capped at 25 frames. Learned policies such as
+the out-of-sample SEM-FASTGym reinforcement-learning baseline also trail
+at tight budgets, and transferred Bayesian optimization (Pattison et
+al., 2025) and 5-crop DeepFocus retrained at 32\% of its schedule
+(Schubert et al., 2024) reach only 25.15\% and 28.45\% at 50 frames
+(Table~\ref{tab:1}).
+
+\begin{summaryfigure}
+\includegraphics[width=1.0\textwidth]{figures/fig1_system_diagram.png}
+\caption{The training-free controller turns a blurred, astigmatic micrograph into
+exact focus in three physical stages without learned weights. Shown is
+the training-free variant on median-gain Volume 31 from start (-2, +4,
+-4) to illustrate the texture-canceling pipeline used alone below 20
+frames and as the polish core at all budgets. (a) Unmodified blurry
+start micrograph (388 by 388 pixels, 8-bit 0 to 255, 100-pixel scale
+bar). (b) Polar Fourier log-spectral ratio between a focus probe and the
+start frame (47 radial rings by 12 angles; colorbar -2.4 to +2.4). (c)
+Two-dimensional (z, x) projection (y moves from -4 to 0; 21 frames
+total) of the three-dimensional blur-model jump (teal) and sharpness
+polish over real sharpness contours versus quadratic line search (Zhang
+et al., 2026) stalling at (-4, +4) in 8 frames (dashed orange). (d)
+Structure-tensor sharpness map at y = 0 (log minimum eigenvalue 3.5 to
+5.1; white circles mark four cardinal checks around the verified peak
+star). (e) Sharp output at exact focus (0, 0, 0). The bottom row shows
+the budget switch: training-free below 20 frames, a trained jump-network
+warm start at 20 to 37 frames, and the jump network into sharpness
+polish at 38 frames and above.}\label{fig:1}
+\end{summaryfigure}
+
+\section*{2. How the controller works stage by stage}
+
+The training-free controller uses no learned weights and runs in 9.47 ms
+per call on one central processing unit (CPU) thread, reading only the
+current micrograph, its step offset from start, and the remaining frame
+budget (Figure~\ref{fig:1}). First, it takes a polar fast Fourier
+transform of each micrograph and forms pairwise log-spectral ratios
+across frames, canceling unknown specimen texture to isolate isotropic
+blur and directional elongation (Figure~\ref{fig:1}b). Second, because
+astigmatic elongation flips sign across focus, a single focus probe on a
+resolved start---or three axis probes when heavily blurred---lets a
+smooth blur-covariance fit jump simultaneously across defocus and both
+stigmation axes (Figure~\ref{fig:1}c). Third, local sharpness polish
+reuses every acquired frame and maximizes the smaller eigenvalue of a
+multi-scale gradient structure tensor, scoring astigmatic line-focus
+ridges below a round beam while checking six neighbors before stopping
+on the sharpest frame (Figure~\ref{fig:1}d and Figure~\ref{fig:1}e).
+
+When at least 20 frames are available, a combined controller adds a
+compact jump network trained leave-one-session-out across the 7
+recording sessions. Below that threshold, it runs the training-free
+controller alone, whereas from 20 to 37 frames the network provides a
+reach-clipped warm start from a three-frame focus bracket ahead of the
+training-free controller. At 38 frames and above, the network jumps
+straight into local sharpness polish, running in 24.11 ms per call on
+one CPU thread.
+
+\section*{3. Headline results on the zero-lag SEM-FASTGym protocol}
+
+Across the development evaluation set, both controllers reach exact
+focus far more often than every baseline at all three frame budgets
+(Figure~\ref{fig:2}, Figure~\ref{fig:3}, Table~\ref{tab:1}). At the
+standard 50-frame budget, the training-free controller outperforms
+quadratic line search (Zhang et al., 2026) by +10.75 percentage points
+while using fewer frames on average. Adding the jump network lifts the
+combined controller to 97.06\% exact focus on the evaluation volumes,
+and to 98.30\% across the full dataset. Cutting the budget to 25 frames
+reveals the steepest gap: the training-free controller still achieves
+92.55\% exact focus, surpassing quadratic line search at twice the frame
+budget.
+
+To test whether local sharpness polish alone explains the lead, I gave
+the out-of-sample SEM-FASTGym reinforcement-learning baseline the exact
+same polish stage. That equal-footing control improves the
+reinforcement-learning baseline substantially, yet the training-free
+controller still leads by +7.63 percentage points at 50 frames
+(Figure~\ref{fig:3}b, Table~\ref{tab:1}). The advantage widens as the
+budget tightens, reaching +33.97 percentage points at 15 frames, where
+the polished reinforcement-learning baseline falls to 45.42\%.
+
+\begin{summaryfigure}
+\includegraphics[width=0.52\textwidth]{figures/fig2_micrograph_sidebyside.png}
+\caption{On a median-gain specimen, the training-free controller reaches exact
+focus in 21 frames while quadratic line search stalls off focus.
+Unmodified Hitachi SU7000 micrographs from Volume 31 (rank 8 of 14 by
+50-frame gain, +0.82 percentage points over quadratic line search;
+15,000x magnification, 30 digital-to-analog converter units per step,
+raw 8-bit 0 to 255 counts, zero contrast stretching, 100-pixel scale
+bars); the training-free variant is shown to illustrate the core
+zero-weight method. (a) Median-distance start where quadratic line
+search fails: (-2, +4, -4) steps (L1 distance 10). (b) Quadratic line
+search (Zhang et al., 2026) stalls at (-4, +4, -4) after 8 frames (L1
+distance 12). (c) The training-free controller reaches exact focus (0,
+0, 0) in 21 frames.}\label{fig:2}
+\end{summaryfigure}
+
+\begin{summaryfigure}
+\includegraphics[width=1.0\textwidth]{figures/fig3_headline_comparison.png}
+\caption{Both controllers outperform every baseline across 50-, 25-, and 15-frame
+budgets, and every 95\% paired bootstrap interval in panel b lies above
+zero (10,206 development starts on the 14 evaluation volumes). (a)
+Exact-optimum success across budgets (teal marks the combined controller
+at 50 frames; it uses the jump network warm start at 25 frames and
+matches the training-free controller below 20 frames). (b) Paired gains
+in percentage points with 95\% paired 14-volume bootstrap intervals
+(10,000 resamples) and volumes won of 14; dashed orange line marks zero.}\label{fig:3}
+\end{summaryfigure}
+
+\begin{summarytable}
+\caption{The training-free and combined controllers reach exact focus more often
+than every baseline at 50, 25, and 15 frames on the 14 evaluation
+volumes. Higher values are better (↑). Results cover 10,206 development
+starts under the unchanged zero-lag protocol; 50-frame 95\% intervals
+and volume wins compare against quadratic line search (Zhang et al.,
+2026) via paired 14-volume bootstrap (10,000 resamples). MAPFoSt, BEACON
+(Bayesian optimization), 5-crop DeepFocus (32\% training schedule), and
+SEM-FASTGym reinforcement learning (out-of-sample on 26 volumes) use
+return-to-best wrappers; the combined controller adds the 7-fold jump
+network at 20 frames and above. Full 40-volume tables live in the
+README.}\label{tab:1}
+{\sffamily\fontsize{7.5}{8.4}\selectfont
+\setlength{\tabcolsep}{3.8pt}
+\renewcommand{\arraystretch}{1.02}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X r r r r r r@{}}
+\toprule
+\multirow{2}{*}{\textbf{Controller}} & \multicolumn{3}{c}{\textbf{Exact focus (\% $\uparrow$)}} & \multicolumn{3}{c}{\textbf{Comparison vs quadratic line search}} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+ & \textbf{50 frames} & \textbf{25 frames} & \textbf{15 frames} & \textbf{Gain (pp $\uparrow$)} & \textbf{95\% interval (pp)} & \textbf{Volumes won} \\
+\midrule
+MAPFoSt (Binding et al., 2013) & 11.39 & 11.39 & 8.69 & -- & -- & -- \\
+BEACON (Pattison et al., 2025) & 25.15 & 14.83 & 3.65 & -- & -- & -- \\
+5-crop DeepFocus (Schubert et al., 2024) & 28.45 & 23.19 & 12.99 & -- & -- & -- \\
+SEM-FASTGym reinforcement learning & 78.89 & 74.31 & 44.99 & -- & -- & -- \\
+Quadratic line search (Zhang et al., 2026) & 83.79 & 8.99 & 0.14 & Baseline & -- & -- \\
+SEM-FASTGym reinforcement learning + sharpness polish & 86.91 & 79.35 & 45.42 & -- & -- & -- \\
+\midrule
+\rowcolor{rowTint}\textbf{Training-free controller (0 weights)} & \textbf{94.54} & \textbf{92.55} & \textbf{79.39} & \textbf{+10.75} & \textbf{+3.37 to +19.66} & \textbf{9 of 14} \\
+\rowcolor{headlineTint}\textbf{Combined controller} & \textbf{97.06} & \textbf{94.34} & \textbf{79.39} & \textbf{+13.27} & \textbf{+4.74 to +23.04} & \textbf{10 of 14} \\
+\bottomrule
+\end{tabularx}}
+\end{summarytable}
+
+\section*{4. Practical impact and offline verification}
+
+For microscopists imaging beam-sensitive samples, focusing reliably
+under a 25-frame cap on one CPU thread cuts electron exposure without
+requiring graphics hardware or specimen retraining. Even at that tight
+cap, the training-free controller averages 19.86 frames per run versus
+28.93 frames for quadratic line search at double the budget. To verify
+that logged tables match live execution, I ran 216 unmemoized simulator
+episodes for each controller across 18 volumes and confirmed zero
+mismatches against offline logs, while corrupted frames raise explicit
+errors. Eleven standard-library Python replay scripts verify SHA-256
+hashes and recompute every benchmark table offline (see README
+quickstart commands). Code (MIT) and logs:
+https://github.com/iamkucuk/mic3-fast-sem-autofocus; dataset CC BY 4.0
+(SEM-FASTGym V1.0, University of Toronto OCCAM).
+
+\bibliographystyle{apalike}
+\nocite{batten2000,binding2013,ong1997,pattison2025,schubert2024,zhang2026}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,22 @@
+{
+ "anchor": {
+  "method": "cnniter:p2:3:plain",
+  "rows_checked": 120,
+  "rows_differing": 0
+ },
+ "arms": [
+  "df5:3:plain",
+  "df5:3:rtb",
+  "df5:all:plain",
+  "df5:all:rtb",
+  "df5:3:polish",
+  "df5:all:polish"
+ ],
+ "clip": "none (upstream rounds only)",
+ "dzs": [
+  -1,
+  1
+ ],
+ "episodes_per_arm": 76038,
+ "wall_s": 9.8
+}

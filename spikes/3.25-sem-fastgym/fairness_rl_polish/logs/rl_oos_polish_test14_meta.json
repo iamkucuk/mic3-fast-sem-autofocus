@@ -1,0 +1,65 @@
+{
+  "anchor_vs_per_volume_eval": {
+    "checked_cells": 28,
+    "checked_episodes": 20412,
+    "diff_cells": 0,
+    "diff_episodes": 0
+  },
+  "arms": [
+    "rl_rtb_oos",
+    "rl_oos_phys_polish",
+    "rl_oos_rtb_lminms"
+  ],
+  "caps": [
+    50,
+    25,
+    15
+  ],
+  "evidence_level": "development",
+  "n_volumes": 14,
+  "per_vol_wall_s": {
+    "vol_18": 6.41,
+    "vol_19": 6.48,
+    "vol_20": 6.21,
+    "vol_21": 8.23,
+    "vol_22": 7.46,
+    "vol_23": 6.3,
+    "vol_24": 6.68,
+    "vol_25": 6.01,
+    "vol_26": 5.97,
+    "vol_27": 7.63,
+    "vol_28": 7.31,
+    "vol_29": 6.61,
+    "vol_30": 6.96,
+    "vol_31": 6.34
+  },
+  "polish_config": {
+    "min_polish_rem": 1,
+    "phys_max_excursion": 6,
+    "same_as": "pcp_fusion/FROZEN_POLISH_CONFIG"
+  },
+  "rl_bundle": "larmor_hysteresis_v2/models/train26",
+  "split": "Test-14 (vol_18..vol_31; Train-26 OOS RL bundle; development, pre-registered in PREREG_RLPOLISH_T14.md)",
+  "split_key": "test14",
+  "test14_scored": true,
+  "total_ep_rows": 91854,
+  "total_pv_rows": 126,
+  "volumes": [
+    "vol_18",
+    "vol_19",
+    "vol_20",
+    "vol_21",
+    "vol_22",
+    "vol_23",
+    "vol_24",
+    "vol_25",
+    "vol_26",
+    "vol_27",
+    "vol_28",
+    "vol_29",
+    "vol_30",
+    "vol_31"
+  ],
+  "wall_s": 28.0,
+  "workers": 4
+}

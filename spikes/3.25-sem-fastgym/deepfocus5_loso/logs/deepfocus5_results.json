@@ -1,0 +1,379 @@
+{
+ "folds": [
+  {
+   "deepfocus5_mae": 1.6418,
+   "deepfocus5_mae_3dp": 1.642,
+   "lattice_points": 2401,
+   "predict_zero_mae": 1.7143,
+   "predict_zero_mae_3dp": 1.714,
+   "session": "2026-03-29",
+   "volumes": 7,
+   "worse_than_zero": false
+  },
+  {
+   "deepfocus5_mae": 1.9977,
+   "deepfocus5_mae_3dp": 1.998,
+   "lattice_points": 2058,
+   "predict_zero_mae": 1.7143,
+   "predict_zero_mae_3dp": 1.714,
+   "session": "2026-04-03",
+   "volumes": 6,
+   "worse_than_zero": true
+  },
+  {
+   "deepfocus5_mae": 2.3994,
+   "deepfocus5_mae_3dp": 2.399,
+   "lattice_points": 2662,
+   "predict_zero_mae": 2.7273,
+   "predict_zero_mae_3dp": 2.727,
+   "session": "2026-08-24",
+   "volumes": 2,
+   "worse_than_zero": false
+  },
+  {
+   "deepfocus5_mae": 1.9909,
+   "deepfocus5_mae_3dp": 1.991,
+   "lattice_points": 1458,
+   "predict_zero_mae": 2.2222,
+   "predict_zero_mae_3dp": 2.222,
+   "session": "2026-08-27",
+   "volumes": 2,
+   "worse_than_zero": false
+  },
+  {
+   "deepfocus5_mae": 2.0145,
+   "deepfocus5_mae_3dp": 2.014,
+   "lattice_points": 5103,
+   "predict_zero_mae": 2.2222,
+   "predict_zero_mae_3dp": 2.222,
+   "session": "2026-10-08",
+   "volumes": 7,
+   "worse_than_zero": false
+  },
+  {
+   "deepfocus5_mae": 1.8235,
+   "deepfocus5_mae_3dp": 1.824,
+   "lattice_points": 5103,
+   "predict_zero_mae": 2.2222,
+   "predict_zero_mae_3dp": 2.222,
+   "session": "2026-10-29",
+   "volumes": 7,
+   "worse_than_zero": false
+  },
+  {
+   "deepfocus5_mae": 1.7143,
+   "deepfocus5_mae_3dp": 1.714,
+   "lattice_points": 6561,
+   "predict_zero_mae": 2.2222,
+   "predict_zero_mae_3dp": 2.222,
+   "session": "2026-10-31",
+   "volumes": 9,
+   "worse_than_zero": false
+  }
+ ],
+ "lso_picks": {
+  "15": {
+   "2026-03-29": "df5:all:rtb",
+   "2026-04-03": "df5:all:rtb",
+   "2026-08-24": "df5:all:rtb",
+   "2026-08-27": "df5:all:rtb",
+   "2026-10-08": "df5:all:rtb",
+   "2026-10-29": "df5:all:rtb",
+   "2026-10-31": "df5:all:rtb"
+  },
+  "25": {
+   "2026-03-29": "df5:all:rtb",
+   "2026-04-03": "df5:all:rtb",
+   "2026-08-24": "df5:all:rtb",
+   "2026-08-27": "df5:all:rtb",
+   "2026-10-08": "df5:all:rtb",
+   "2026-10-29": "df5:all:rtb",
+   "2026-10-31": "df5:all:rtb"
+  },
+  "50": {
+   "2026-03-29": "df5:all:rtb",
+   "2026-04-03": "df5:all:rtb",
+   "2026-08-24": "df5:all:rtb",
+   "2026-08-27": "df5:all:rtb",
+   "2026-10-08": "df5:all:rtb",
+   "2026-10-29": "df5:all:rtb",
+   "2026-10-31": "df5:all:rtb"
+  }
+ },
+ "rates": {
+  "df5:3:plain": {
+   "blind14": {
+    "15": [
+     225,
+     10206,
+     2.2
+    ],
+    "25": [
+     225,
+     10206,
+     2.2
+    ],
+    "50": [
+     225,
+     10206,
+     2.2
+    ]
+   },
+   "full40": {
+    "15": [
+     774,
+     25346,
+     3.05
+    ],
+    "25": [
+     774,
+     25346,
+     3.05
+    ],
+    "50": [
+     774,
+     25346,
+     3.05
+    ]
+   }
+  },
+  "df5:3:polish": {
+   "blind14": {
+    "15": [
+     3455,
+     10206,
+     33.85
+    ],
+    "25": [
+     7433,
+     10206,
+     72.83
+    ],
+    "50": [
+     8073,
+     10206,
+     79.1
+    ]
+   },
+   "full40": {
+    "15": [
+     8519,
+     25346,
+     33.61
+    ],
+    "25": [
+     18550,
+     25346,
+     73.19
+    ],
+    "50": [
+     20303,
+     25346,
+     80.1
+    ]
+   }
+  },
+  "df5:3:rtb": {
+   "blind14": {
+    "15": [
+     882,
+     10206,
+     8.64
+    ],
+    "25": [
+     882,
+     10206,
+     8.64
+    ],
+    "50": [
+     882,
+     10206,
+     8.64
+    ]
+   },
+   "full40": {
+    "15": [
+     2235,
+     25346,
+     8.82
+    ],
+    "25": [
+     2235,
+     25346,
+     8.82
+    ],
+    "50": [
+     2235,
+     25346,
+     8.82
+    ]
+   }
+  },
+  "df5:all:plain": {
+   "blind14": {
+    "15": [
+     254,
+     10206,
+     2.49
+    ],
+    "25": [
+     231,
+     10206,
+     2.26
+    ],
+    "50": [
+     229,
+     10206,
+     2.24
+    ]
+   },
+   "full40": {
+    "15": [
+     921,
+     25346,
+     3.63
+    ],
+    "25": [
+     1107,
+     25346,
+     4.37
+    ],
+    "50": [
+     1307,
+     25346,
+     5.16
+    ]
+   }
+  },
+  "df5:all:polish": {
+   "blind14": {
+    "15": [
+     1756,
+     10206,
+     17.21
+    ],
+    "25": [
+     3495,
+     10206,
+     34.24
+    ],
+    "50": [
+     3916,
+     10206,
+     38.37
+    ]
+   },
+   "full40": {
+    "15": [
+     4840,
+     25346,
+     19.1
+    ],
+    "25": [
+     9432,
+     25346,
+     37.21
+    ],
+    "50": [
+     10484,
+     25346,
+     41.36
+    ]
+   }
+  },
+  "df5:all:rtb": {
+   "blind14": {
+    "15": [
+     1326,
+     10206,
+     12.99
+    ],
+    "25": [
+     2367,
+     10206,
+     23.19
+    ],
+    "50": [
+     2904,
+     10206,
+     28.45
+    ]
+   },
+   "full40": {
+    "15": [
+     3440,
+     25346,
+     13.57
+    ],
+    "25": [
+     5741,
+     25346,
+     22.65
+    ],
+    "50": [
+     6552,
+     25346,
+     25.85
+    ]
+   }
+  },
+  "lso_choice_iter": {
+   "blind14": {
+    "15": [
+     1326,
+     10206,
+     12.99
+    ],
+    "25": [
+     2367,
+     10206,
+     23.19
+    ],
+    "50": [
+     2904,
+     10206,
+     28.45
+    ]
+   },
+   "full40": {
+    "15": [
+     3440,
+     25346,
+     13.57
+    ],
+    "25": [
+     5741,
+     25346,
+     22.65
+    ],
+    "50": [
+     6552,
+     25346,
+     25.85
+    ]
+   }
+  }
+ },
+ "run": {
+  "anchor": {
+   "method": "cnniter:p2:3:plain",
+   "rows_checked": 120,
+   "rows_differing": 0
+  },
+  "arms": [
+   "df5:3:plain",
+   "df5:3:rtb",
+   "df5:all:plain",
+   "df5:all:rtb",
+   "df5:3:polish",
+   "df5:all:polish"
+  ],
+  "clip": "none (upstream rounds only)",
+  "dzs": [
+   -1,
+   1
+  ],
+  "episodes_per_arm": 76038,
+  "wall_s": 9.8
+ }
+}

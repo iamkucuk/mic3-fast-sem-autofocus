@@ -1,0 +1,38 @@
+{
+  "blind14_touched": false,
+  "total_wall_s": 912.3,
+  "folds": [
+    {
+      "held_day": "2026-03-29",
+      "n_train_volumes": 19,
+      "train_volumes": [
+        "vol_08",
+        "vol_09",
+        "vol_10",
+        "vol_11",
+        "vol_12",
+        "vol_13",
+        "vol_14",
+        "vol_15",
+        "vol_16",
+        "vol_17",
+        "vol_32",
+        "vol_33",
+        "vol_34",
+        "vol_35",
+        "vol_36",
+        "vol_37",
+        "vol_38",
+        "vol_39",
+        "vol_40"
+      ],
+      "blind14_touched": false,
+      "total_timesteps": 1499136,
+      "seed": 0,
+      "final_rolling1k_train_success_pct": 51.7,
+      "onnx_action_agreement": 1.0,
+      "onnx_max_abs_diff": 2.86102294921875e-06,
+      "wall_s": 912.3
+    }
+  ]
+}

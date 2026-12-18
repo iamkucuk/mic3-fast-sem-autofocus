@@ -1,0 +1,52 @@
+{
+ "arms": {
+  "polish": "pcp_fusion/logs/pcp_polish_episodes.csv.gz",
+  "system1": "logs/jev_episodes.csv.gz"
+ },
+ "blind14_rows_read": 0,
+ "leave_one_volume_out_flips": {
+  "vol_14": {
+   "flipped_caps": {
+    "50": "polish"
+   },
+   "success_without": {
+    "50": {
+     "polish": 13711,
+     "system1": 13694
+    }
+   }
+  }
+ },
+ "rule": "per cap, serve the arm with more Train-26 exact-optimum successes",
+ "selection": {
+  "15": {
+   "arm": "polish",
+   "episodes": 15140,
+   "margin_episodes": 1761,
+   "success": {
+    "polish": 13334,
+    "system1": 11573
+   }
+  },
+  "25": {
+   "arm": "polish",
+   "episodes": 15140,
+   "margin_episodes": 424,
+   "success": {
+    "polish": 14593,
+    "system1": 14169
+   }
+  },
+  "50": {
+   "arm": "system1",
+   "episodes": 15140,
+   "margin_episodes": 291,
+   "success": {
+    "polish": 14718,
+    "system1": 15009
+   }
+  }
+ },
+ "split": "train26_only",
+ "threshold_note": "Train-26 contains caps 25 and 50 only, so any total-budget cut in 26..50 realises this selection; the controller reuses System-1's existing total_budget >= 38 boundary. The cut value is a convention, not data-selected."
+}

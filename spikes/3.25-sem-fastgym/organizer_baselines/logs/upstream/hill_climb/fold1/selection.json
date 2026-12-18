@@ -1,0 +1,167 @@
+{
+  "method": "hill_climb",
+  "fold": 1,
+  "budget": 50,
+  "select_starts_per_grid": 96,
+  "chosen_index": 11,
+  "chosen_params": {
+    "measure": "polar_total",
+    "steps": [
+      2,
+      1
+    ]
+  },
+  "train_success_of_chosen": 0.6871744791666666,
+  "configs": [
+    {
+      "index": 11,
+      "params": {
+        "measure": "polar_total",
+        "steps": [
+          2,
+          1
+        ]
+      },
+      "train_success": 0.6871744791666666,
+      "train_mean_frames": 37.60319010416667,
+      "train_truncated": 0.0888671875
+    },
+    {
+      "index": 10,
+      "params": {
+        "measure": "polar_total",
+        "steps": [
+          1
+        ]
+      },
+      "train_success": 0.5504557291666666,
+      "train_mean_frames": 37.306315104166664,
+      "train_truncated": 0.19889322916666669
+    },
+    {
+      "index": 3,
+      "params": {
+        "measure": "normvar",
+        "steps": [
+          2,
+          1
+        ]
+      },
+      "train_success": 0.46907552083333337,
+      "train_mean_frames": 35.0126953125,
+      "train_truncated": 0.09602864583333334
+    },
+    {
+      "index": 1,
+      "params": {
+        "measure": "variance",
+        "steps": [
+          2,
+          1
+        ]
+      },
+      "train_success": 0.45182291666666663,
+      "train_mean_frames": 35.371419270833336,
+      "train_truncated": 0.10286458333333334
+    },
+    {
+      "index": 2,
+      "params": {
+        "measure": "normvar",
+        "steps": [
+          1
+        ]
+      },
+      "train_success": 0.43098958333333337,
+      "train_mean_frames": 36.27962239583333,
+      "train_truncated": 0.18782552083333331
+    },
+    {
+      "index": 5,
+      "params": {
+        "measure": "tenengrad",
+        "steps": [
+          2,
+          1
+        ]
+      },
+      "train_success": 0.3935546875,
+      "train_mean_frames": 34.525390625,
+      "train_truncated": 0.095703125
+    },
+    {
+      "index": 0,
+      "params": {
+        "measure": "variance",
+        "steps": [
+          1
+        ]
+      },
+      "train_success": 0.388671875,
+      "train_mean_frames": 35.74479166666667,
+      "train_truncated": 0.18619791666666669
+    },
+    {
+      "index": 4,
+      "params": {
+        "measure": "tenengrad",
+        "steps": [
+          1
+        ]
+      },
+      "train_success": 0.2975260416666667,
+      "train_mean_frames": 29.254557291666664,
+      "train_truncated": 0.09830729166666667
+    },
+    {
+      "index": 9,
+      "params": {
+        "measure": "brenner",
+        "steps": [
+          2,
+          1
+        ]
+      },
+      "train_success": 0.2604166666666667,
+      "train_mean_frames": 30.971354166666668,
+      "train_truncated": 0.06998697916666667
+    },
+    {
+      "index": 8,
+      "params": {
+        "measure": "brenner",
+        "steps": [
+          1
+        ]
+      },
+      "train_success": 0.19889322916666669,
+      "train_mean_frames": 29.095052083333336,
+      "train_truncated": 0.09375
+    },
+    {
+      "index": 7,
+      "params": {
+        "measure": "laplacian",
+        "steps": [
+          2,
+          1
+        ]
+      },
+      "train_success": 0.14876302083333331,
+      "train_mean_frames": 28.854817708333332,
+      "train_truncated": 0.06282552083333334
+    },
+    {
+      "index": 6,
+      "params": {
+        "measure": "laplacian",
+        "steps": [
+          1
+        ]
+      },
+      "train_success": 0.09993489583333333,
+      "train_mean_frames": 25.201497395833336,
+      "train_truncated": 0.04947916666666667
+    }
+  ]
+}

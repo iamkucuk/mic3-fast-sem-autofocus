@@ -1,0 +1,73 @@
+{
+  "evidence_level": "development",
+  "split": "test14",
+  "n_volumes": 14,
+  "starts_per_volume": 729,
+  "total_starts_per_cap": 10206,
+  "n_resamples": 10000,
+  "seed": 0,
+  "selected_candidate": {
+    "chain": 1,
+    "round": 4,
+    "candidate_path": "runs/chain_1/round_4/candidate.py",
+    "candidate_sha256": "75253fd9b2191f64b65666c069ba0db731ef8b1eb63a10364e1585d161fc7f1d",
+    "selection_score_cv5_3cap": 0.502105,
+    "cv5_cap50": 0.600154,
+    "cv5_cap25": 0.56485,
+    "cv5_cap15": 0.341311,
+    "mean_oob_3cap": 0.017393,
+    "mean_steps_3cap": 23.514
+  },
+  "caps": {
+    "50": {
+      "selected_loop_polish_exact": 0.779443,
+      "selected_loop_polish_success": 7955,
+      "selected_loop_polish_oob": 0.047717,
+      "selected_loop_polish_mean_steps": 35.383,
+      "pcp_c3_polish_exact": 0.945522,
+      "pcp_c3_polish_success": 9650,
+      "pcp_c3_polish_oob": 0.009112,
+      "pcp_c3_polish_mean_steps": 22.617,
+      "diff_pts": -16.6079,
+      "ci95_lo_pts": -31.3639,
+      "ci95_hi_pts": -4.321,
+      "verdict": "LOSS"
+    },
+    "25": {
+      "selected_loop_polish_exact": 0.547521,
+      "selected_loop_polish_success": 5588,
+      "selected_loop_polish_oob": 0.047717,
+      "selected_loop_polish_mean_steps": 24.044,
+      "pcp_c3_polish_exact": 0.925632,
+      "pcp_c3_polish_success": 9447,
+      "pcp_c3_polish_oob": 0.009112,
+      "pcp_c3_polish_mean_steps": 19.862,
+      "diff_pts": -37.8111,
+      "ci95_lo_pts": -55.8985,
+      "ci95_hi_pts": -21.2914,
+      "verdict": "LOSS"
+    },
+    "15": {
+      "selected_loop_polish_exact": 0.216049,
+      "selected_loop_polish_success": 2205,
+      "selected_loop_polish_oob": 0.0,
+      "selected_loop_polish_mean_steps": 14.728,
+      "pcp_c3_polish_exact": 0.793945,
+      "pcp_c3_polish_success": 8103,
+      "pcp_c3_polish_oob": 0.008328,
+      "pcp_c3_polish_mean_steps": 14.322,
+      "diff_pts": -57.7895,
+      "ci95_lo_pts": -67.2937,
+      "ci95_hi_pts": -47.7856,
+      "verdict": "LOSS"
+    }
+  },
+  "mean_3cap": {
+    "selected_loop_polish_macro": 0.514338,
+    "pcp_c3_polish_macro": 0.888366,
+    "diff_pts": -37.4028,
+    "ci95_lo_pts": -50.2711,
+    "ci95_hi_pts": -26.2721,
+    "verdict": "LOSS"
+  }
+}

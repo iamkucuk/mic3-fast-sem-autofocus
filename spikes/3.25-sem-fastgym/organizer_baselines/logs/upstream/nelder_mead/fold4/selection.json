@@ -1,0 +1,74 @@
+{
+  "method": "nelder_mead",
+  "fold": 4,
+  "budget": 50,
+  "select_starts_per_grid": 96,
+  "chosen_index": 2,
+  "chosen_params": {
+    "init_step": 2,
+    "xatol": 0.5
+  },
+  "train_success_of_chosen": 0.39680989583333337,
+  "configs": [
+    {
+      "index": 2,
+      "params": {
+        "init_step": 2,
+        "xatol": 0.5
+      },
+      "train_success": 0.39680989583333337,
+      "train_mean_frames": 29.166666666666664,
+      "train_truncated": 0.022135416666666664
+    },
+    {
+      "index": 3,
+      "params": {
+        "init_step": 2,
+        "xatol": 1.0
+      },
+      "train_success": 0.3961588541666667,
+      "train_mean_frames": 27.486653645833336,
+      "train_truncated": 0.021809895833333332
+    },
+    {
+      "index": 4,
+      "params": {
+        "init_step": 3,
+        "xatol": 0.5
+      },
+      "train_success": 0.3173828125,
+      "train_mean_frames": 19.6650390625,
+      "train_truncated": 0.017578125
+    },
+    {
+      "index": 5,
+      "params": {
+        "init_step": 3,
+        "xatol": 1.0
+      },
+      "train_success": 0.3167317708333333,
+      "train_mean_frames": 18.5107421875,
+      "train_truncated": 0.017578125
+    },
+    {
+      "index": 0,
+      "params": {
+        "init_step": 1,
+        "xatol": 0.5
+      },
+      "train_success": 0.17936197916666669,
+      "train_mean_frames": 27.2255859375,
+      "train_truncated": 0.041666666666666664
+    },
+    {
+      "index": 1,
+      "params": {
+        "init_step": 1,
+        "xatol": 1.0
+      },
+      "train_success": 0.17903645833333331,
+      "train_mean_frames": 25.959309895833332,
+      "train_truncated": 0.041666666666666664
+    }
+  ]
+}

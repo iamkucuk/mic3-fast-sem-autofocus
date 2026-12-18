@@ -1,0 +1,12 @@
+{
+  "../logs/volumes_meta.csv": "f99a53e4448da91a34a0ed40662b3c7af30d5802077cb3e8dc4adf319f09b1e0",
+  "../pcp_fusion/vendor_pcp_c3_065f6f2.py": "9727b78b92205df25e9c325e4dd2b0f5c64a02d71fc952ce96d5947a73f2e8ac",
+  "../side_325_next4/unified_cnn_reachjump.py": "d0be5fd2e300dab161db345a57efe521bf5fae95b6f2b217efba47492ddbfafc",
+  "../unified_3regime/logs/unified_3regime_episodes.csv.gz": "ade831e272138c16134e942e8c7955ce1fd5ce89ffa14da0c79039508e8e82b0",
+  "PREREG_NEXT5.md": "1c1c71b6d479a1aa6711844d842d2dd824460749ac18d18012bd77ed3b0f694f",
+  "eval_side_325_next5.py": "e431792f141e1576316ac0f1ed8a46ae1c1c08b6bf56b0425f3d7baafad7ee07",
+  "logs/eval_side_325_next5.json": "96144118bd0b06ba60cca7e315bed8634f97d27d0b85a5835a64c3171279fdd6",
+  "logs/unified_baseline_full40_episodes.csv.gz": "ade831e272138c16134e942e8c7955ce1fd5ce89ffa14da0c79039508e8e82b0",
+  "logs/unified_cnn_reachjump_cap25_full40_episodes.csv.gz": "a0eef07ebda11e3f4c28e8e4160be42905ef2a16c29bbc84806d73d3c0cf1d07",
+  "unified_cnn_reachjump_cap25.py": "f49bacccd0849a075ebbdfe5df0913b6501ed17d011c2f401842417f4400e5c9"
+}

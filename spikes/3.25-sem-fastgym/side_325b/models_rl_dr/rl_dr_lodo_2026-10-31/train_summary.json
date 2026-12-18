@@ -1,0 +1,30 @@
+{
+  "held_day": "2026-10-31",
+  "n_train_volumes": 17,
+  "train_volumes": [
+    "vol_01",
+    "vol_02",
+    "vol_03",
+    "vol_04",
+    "vol_05",
+    "vol_06",
+    "vol_07",
+    "vol_08",
+    "vol_09",
+    "vol_10",
+    "vol_11",
+    "vol_12",
+    "vol_13",
+    "vol_14",
+    "vol_15",
+    "vol_16",
+    "vol_17"
+  ],
+  "blind14_touched": false,
+  "total_timesteps": 1499136,
+  "seed": 4,
+  "final_rolling1k_train_success_pct": 54.2,
+  "onnx_action_agreement": 1.0,
+  "onnx_max_abs_diff": 2.86102294921875e-06,
+  "wall_s": 912.2
+}

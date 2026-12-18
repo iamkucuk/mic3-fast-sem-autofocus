@@ -1,0 +1,33 @@
+{
+  "held_day": "2026-04-03",
+  "n_train_volumes": 20,
+  "train_volumes": [
+    "vol_01",
+    "vol_02",
+    "vol_03",
+    "vol_04",
+    "vol_05",
+    "vol_06",
+    "vol_07",
+    "vol_14",
+    "vol_15",
+    "vol_16",
+    "vol_17",
+    "vol_32",
+    "vol_33",
+    "vol_34",
+    "vol_35",
+    "vol_36",
+    "vol_37",
+    "vol_38",
+    "vol_39",
+    "vol_40"
+  ],
+  "blind14_touched": false,
+  "total_timesteps": 1499136,
+  "seed": 1,
+  "final_rolling1k_train_success_pct": 56.0,
+  "onnx_action_agreement": 1.0,
+  "onnx_max_abs_diff": 2.86102294921875e-06,
+  "wall_s": 912.1
+}

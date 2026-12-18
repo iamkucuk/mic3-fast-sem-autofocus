@@ -1,0 +1,186 @@
+{
+  "5": {
+    "macro": {
+      "success": 0.0,
+      "within_1": 0.0,
+      "wrong_spot": 0.0,
+      "never_terminate": 1.0,
+      "left_area": 0.0,
+      "landed": 0.0017576695581230728,
+      "mean_frames": 5.0,
+      "mean_distinct": 5.0,
+      "mean_requests": 5.0
+    },
+    "per_grid_success": {
+      "vol_11": 0.0,
+      "vol_12": 0.0,
+      "vol_21": 0.0,
+      "vol_25": 0.0,
+      "vol_26": 0.0,
+      "vol_29": 0.0,
+      "vol_33": 0.0,
+      "vol_37": 0.0
+    }
+  },
+  "10": {
+    "macro": {
+      "success": 0.0,
+      "within_1": 0.0,
+      "wrong_spot": 0.0,
+      "never_terminate": 1.0,
+      "left_area": 0.0,
+      "landed": 0.0017576695581230728,
+      "mean_frames": 10.0,
+      "mean_distinct": 10.0,
+      "mean_requests": 10.0
+    },
+    "per_grid_success": {
+      "vol_11": 0.0,
+      "vol_12": 0.0,
+      "vol_21": 0.0,
+      "vol_25": 0.0,
+      "vol_26": 0.0,
+      "vol_29": 0.0,
+      "vol_33": 0.0,
+      "vol_37": 0.0
+    }
+  },
+  "15": {
+    "macro": {
+      "success": 0.0,
+      "within_1": 0.0,
+      "wrong_spot": 0.0,
+      "never_terminate": 1.0,
+      "left_area": 0.0,
+      "landed": 0.0017576695581230728,
+      "mean_frames": 15.0,
+      "mean_distinct": 15.0,
+      "mean_requests": 15.0
+    },
+    "per_grid_success": {
+      "vol_11": 0.0,
+      "vol_12": 0.0,
+      "vol_21": 0.0,
+      "vol_25": 0.0,
+      "vol_26": 0.0,
+      "vol_29": 0.0,
+      "vol_33": 0.0,
+      "vol_37": 0.0
+    }
+  },
+  "20": {
+    "macro": {
+      "success": 0.0,
+      "within_1": 0.0,
+      "wrong_spot": 0.0,
+      "never_terminate": 1.0,
+      "left_area": 0.0,
+      "landed": 0.0017576695581230728,
+      "mean_frames": 20.0,
+      "mean_distinct": 20.0,
+      "mean_requests": 20.0
+    },
+    "per_grid_success": {
+      "vol_11": 0.0,
+      "vol_12": 0.0,
+      "vol_21": 0.0,
+      "vol_25": 0.0,
+      "vol_26": 0.0,
+      "vol_29": 0.0,
+      "vol_33": 0.0,
+      "vol_37": 0.0
+    }
+  },
+  "25": {
+    "macro": {
+      "success": 0.0,
+      "within_1": 0.0,
+      "wrong_spot": 0.0,
+      "never_terminate": 1.0,
+      "left_area": 0.0,
+      "landed": 0.0017576695581230728,
+      "mean_frames": 25.0,
+      "mean_distinct": 25.0,
+      "mean_requests": 25.0
+    },
+    "per_grid_success": {
+      "vol_11": 0.0,
+      "vol_12": 0.0,
+      "vol_21": 0.0,
+      "vol_25": 0.0,
+      "vol_26": 0.0,
+      "vol_29": 0.0,
+      "vol_33": 0.0,
+      "vol_37": 0.0
+    }
+  },
+  "30": {
+    "macro": {
+      "success": 0.0,
+      "within_1": 0.0,
+      "wrong_spot": 0.0,
+      "never_terminate": 1.0,
+      "left_area": 0.0,
+      "landed": 0.0017576695581230728,
+      "mean_frames": 30.0,
+      "mean_distinct": 30.0,
+      "mean_requests": 30.0
+    },
+    "per_grid_success": {
+      "vol_11": 0.0,
+      "vol_12": 0.0,
+      "vol_21": 0.0,
+      "vol_25": 0.0,
+      "vol_26": 0.0,
+      "vol_29": 0.0,
+      "vol_33": 0.0,
+      "vol_37": 0.0
+    }
+  },
+  "50": {
+    "macro": {
+      "success": 0.0806603358568589,
+      "within_1": 0.18423436393957937,
+      "wrong_spot": 0.7351053002035618,
+      "never_terminate": 0.0,
+      "left_area": 0.0,
+      "landed": 0.0806603358568589,
+      "mean_frames": 50.0,
+      "mean_distinct": 50.0,
+      "mean_requests": 50.0
+    },
+    "per_grid_success": {
+      "vol_11": 0.16326530612244897,
+      "vol_12": 0.12536443148688048,
+      "vol_21": 0.05212620027434842,
+      "vol_25": 0.04938271604938271,
+      "vol_26": 0.06584362139917696,
+      "vol_29": 0.06310013717421124,
+      "vol_33": 0.06310013717421124,
+      "vol_37": 0.06310013717421124
+    }
+  },
+  "100": {
+    "macro": {
+      "success": 0.0806603358568589,
+      "within_1": 0.18423436393957937,
+      "wrong_spot": 0.7351053002035618,
+      "never_terminate": 0.0,
+      "left_area": 0.0,
+      "landed": 0.0806603358568589,
+      "mean_frames": 50.0,
+      "mean_distinct": 50.0,
+      "mean_requests": 50.0
+    },
+    "per_grid_success": {
+      "vol_11": 0.16326530612244897,
+      "vol_12": 0.12536443148688048,
+      "vol_21": 0.05212620027434842,
+      "vol_25": 0.04938271604938271,
+      "vol_26": 0.06584362139917696,
+      "vol_29": 0.06310013717421124,
+      "vol_33": 0.06310013717421124,
+      "vol_37": 0.06310013717421124
+    }
+  }
+}

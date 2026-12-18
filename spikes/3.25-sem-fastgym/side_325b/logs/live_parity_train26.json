@@ -1,0 +1,11 @@
+{
+  "split": "train26_all26",
+  "blind14_touched": false,
+  "n_volumes": 26,
+  "starts_per_vol": 24,
+  "total_starts_per_condition": 624,
+  "live_parity_episodes": 312,
+  "live_parity_mismatches": 0,
+  "mismatch_details": [],
+  "wall_s": 2018.9
+}

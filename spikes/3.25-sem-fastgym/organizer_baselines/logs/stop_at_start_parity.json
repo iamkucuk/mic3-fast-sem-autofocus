@@ -1,0 +1,252 @@
+{
+  "upstream_commit": "95d5048c8623050ba747a8a16940952c23c87350",
+  "method": "stop_at_start",
+  "budget": 50,
+  "open_world_margin": 2,
+  "n_volumes": 40,
+  "total_starts": 25346,
+  "mismatches": 0,
+  "wall_s": 34.55,
+  "per_volume": {
+    "vol_01": {
+      "n_starts": 343,
+      "matched": 343,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_02": {
+      "n_starts": 343,
+      "matched": 343,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_03": {
+      "n_starts": 343,
+      "matched": 343,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_04": {
+      "n_starts": 343,
+      "matched": 343,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_05": {
+      "n_starts": 343,
+      "matched": 343,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_06": {
+      "n_starts": 343,
+      "matched": 343,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_07": {
+      "n_starts": 343,
+      "matched": 343,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_08": {
+      "n_starts": 343,
+      "matched": 343,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_09": {
+      "n_starts": 343,
+      "matched": 343,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_10": {
+      "n_starts": 343,
+      "matched": 343,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_11": {
+      "n_starts": 343,
+      "matched": 343,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_12": {
+      "n_starts": 343,
+      "matched": 343,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_13": {
+      "n_starts": 343,
+      "matched": 343,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_14": {
+      "n_starts": 1331,
+      "matched": 1331,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_15": {
+      "n_starts": 1331,
+      "matched": 1331,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_16": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_17": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_18": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_19": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_20": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_21": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_22": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_23": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_24": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_25": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_26": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_27": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_28": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_29": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_30": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_31": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_32": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_33": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_34": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_35": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_36": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_37": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_38": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_39": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    },
+    "vol_40": {
+      "n_starts": 729,
+      "matched": 729,
+      "table_success": 1,
+      "sim_success": 1
+    }
+  }
+}

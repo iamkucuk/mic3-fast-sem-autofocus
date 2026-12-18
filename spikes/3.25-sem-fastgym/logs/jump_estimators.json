@@ -1,0 +1,226 @@
+{
+ "pd_phys": {
+  "2026-03-29": {
+   "n": 2401,
+   "fit_failed": 1497,
+   "miss_gt2": 0.3042,
+   "mean_residual_l1": 2.035,
+   "exact_landing": 0.052
+  },
+  "2026-04-03": {
+   "n": 2058,
+   "fit_failed": 1084,
+   "miss_gt2": 0.614,
+   "mean_residual_l1": 3.159,
+   "exact_landing": 0.0154
+  },
+  "2026-08-24": {
+   "n": 2662,
+   "fit_failed": 1783,
+   "miss_gt2": 0.8942,
+   "mean_residual_l1": 9.072,
+   "exact_landing": 0.0273
+  },
+  "2026-08-27": {
+   "n": 1458,
+   "fit_failed": 285,
+   "miss_gt2": 0.7511,
+   "mean_residual_l1": 3.967,
+   "exact_landing": 0.0153
+  },
+  "2026-10-08": {
+   "n": 5103,
+   "fit_failed": 3560,
+   "miss_gt2": 0.8004,
+   "mean_residual_l1": 4.871,
+   "exact_landing": 0.0318
+  },
+  "2026-10-29": {
+   "n": 5103,
+   "fit_failed": 3747,
+   "miss_gt2": 0.9049,
+   "mean_residual_l1": 5.813,
+   "exact_landing": 0.0037
+  },
+  "2026-10-31": {
+   "n": 6561,
+   "fit_failed": 4071,
+   "miss_gt2": 0.5092,
+   "mean_residual_l1": 3.05,
+   "exact_landing": 0.0992
+  },
+  "all": {
+   "n": 9319,
+   "miss_gt2": 0.6728,
+   "mean_residual_l1": 4.35
+  }
+ },
+ "pd_cal": {
+  "2026-03-29": {
+   "n": 2401,
+   "fit_failed": 1497,
+   "miss_gt2": 0.2223,
+   "mean_residual_l1": 1.82,
+   "exact_landing": 0.0785
+  },
+  "2026-04-03": {
+   "n": 2058,
+   "fit_failed": 1084,
+   "miss_gt2": 0.5883,
+   "mean_residual_l1": 3.037,
+   "exact_landing": 0.0164
+  },
+  "2026-08-24": {
+   "n": 2662,
+   "fit_failed": 1783,
+   "miss_gt2": 0.8919,
+   "mean_residual_l1": 9.09,
+   "exact_landing": 0.025
+  },
+  "2026-08-27": {
+   "n": 1458,
+   "fit_failed": 285,
+   "miss_gt2": 0.7715,
+   "mean_residual_l1": 4.084,
+   "exact_landing": 0.0171
+  },
+  "2026-10-08": {
+   "n": 5103,
+   "fit_failed": 3560,
+   "miss_gt2": 0.8108,
+   "mean_residual_l1": 4.87,
+   "exact_landing": 0.0279
+  },
+  "2026-10-29": {
+   "n": 5103,
+   "fit_failed": 3747,
+   "miss_gt2": 0.9093,
+   "mean_residual_l1": 5.683,
+   "exact_landing": 0.0059
+  },
+  "2026-10-31": {
+   "n": 6561,
+   "fit_failed": 4071,
+   "miss_gt2": 0.5048,
+   "mean_residual_l1": 2.931,
+   "exact_landing": 0.098
+  },
+  "all": {
+   "n": 9319,
+   "miss_gt2": 0.6657,
+   "mean_residual_l1": 4.282
+  }
+ },
+ "cnn_pm2": {
+  "2026-03-29": {
+   "n": 2401,
+   "fit_failed": 0,
+   "miss_gt2": 0.803,
+   "mean_residual_l1": 3.505,
+   "exact_landing": 0.0017
+  },
+  "2026-04-03": {
+   "n": 2058,
+   "fit_failed": 0,
+   "miss_gt2": 0.7269,
+   "mean_residual_l1": 4.231,
+   "exact_landing": 0.0632
+  },
+  "2026-08-24": {
+   "n": 2662,
+   "fit_failed": 0,
+   "miss_gt2": 0.7712,
+   "mean_residual_l1": 5.016,
+   "exact_landing": 0.0244
+  },
+  "2026-08-27": {
+   "n": 1458,
+   "fit_failed": 0,
+   "miss_gt2": 0.8162,
+   "mean_residual_l1": 4.578,
+   "exact_landing": 0.0158
+  },
+  "2026-10-08": {
+   "n": 5103,
+   "fit_failed": 0,
+   "miss_gt2": 0.747,
+   "mean_residual_l1": 4.032,
+   "exact_landing": 0.021
+  },
+  "2026-10-29": {
+   "n": 5103,
+   "fit_failed": 0,
+   "miss_gt2": 0.7035,
+   "mean_residual_l1": 3.619,
+   "exact_landing": 0.0268
+  },
+  "2026-10-31": {
+   "n": 6561,
+   "fit_failed": 0,
+   "miss_gt2": 0.4362,
+   "mean_residual_l1": 2.464,
+   "exact_landing": 0.0719
+  },
+  "all": {
+   "n": 25346,
+   "miss_gt2": 0.668,
+   "mean_residual_l1": 3.644
+  }
+ },
+ "cnn_p2": {
+  "2026-03-29": {
+   "n": 2401,
+   "fit_failed": 0,
+   "miss_gt2": 0.8051,
+   "mean_residual_l1": 3.68,
+   "exact_landing": 0.0033
+  },
+  "2026-04-03": {
+   "n": 2058,
+   "fit_failed": 0,
+   "miss_gt2": 0.7298,
+   "mean_residual_l1": 4.111,
+   "exact_landing": 0.0403
+  },
+  "2026-08-24": {
+   "n": 2662,
+   "fit_failed": 0,
+   "miss_gt2": 0.7438,
+   "mean_residual_l1": 4.956,
+   "exact_landing": 0.0312
+  },
+  "2026-08-27": {
+   "n": 1458,
+   "fit_failed": 0,
+   "miss_gt2": 0.8642,
+   "mean_residual_l1": 5.033,
+   "exact_landing": 0.0082
+  },
+  "2026-10-08": {
+   "n": 5103,
+   "fit_failed": 0,
+   "miss_gt2": 0.8123,
+   "mean_residual_l1": 4.957,
+   "exact_landing": 0.009
+  },
+  "2026-10-29": {
+   "n": 5103,
+   "fit_failed": 0,
+   "miss_gt2": 0.7402,
+   "mean_residual_l1": 3.799,
+   "exact_landing": 0.0165
+  },
+  "2026-10-31": {
+   "n": 6561,
+   "fit_failed": 0,
+   "miss_gt2": 0.5024,
+   "mean_residual_l1": 2.864,
+   "exact_landing": 0.0486
+  },
+  "all": {
+   "n": 25346,
+   "miss_gt2": 0.7059,
+   "mean_residual_l1": 3.996
+  }
+ }
+}
